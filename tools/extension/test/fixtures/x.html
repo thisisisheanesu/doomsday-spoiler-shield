@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fixture: X timeline</title><link rel="stylesheet" href="_style.css"></head>
+<body><main>
+<header class="fx">Home</header>
+<div data-testid="primaryColumn"><section role="region"><div aria-label="Timeline: Your Home Timeline">
+<div data-testid="cellInnerDiv"><article data-testid="tweet" role="article" data-expect="hide">
+ <div data-testid="User-Name"><span class="name">Rosa Patel</span><span class="handle">@rosa_cooks</span></div>
+ <div data-testid="tweetText" lang="en"><span>Made my grandmother's lentil soup tonight and the whole flat smells like Sunday.</span></div>
+</article></div>
+<div data-testid="cellInnerDiv"><article data-testid="tweet" role="article" data-expect="show">
+ <div data-testid="User-Name"><span class="name">Lentil Lover</span><span class="handle">@lentil_lover</span></div>
+ <div data-testid="tweetText" lang="en"><span>Train cancelled again. Finished the crossword, started a novel, still on the platform.</span></div>
+</article></div>
+<div data-testid="cellInnerDiv"><article data-testid="tweet" role="article" data-expect="hide">
+ <div data-testid="User-Name"><span class="name">Sam Okafor</span><span class="handle">@samo</span></div>
+ <div data-testid="tweetText" lang="en"><span>Rewatched </span><span>Iron Man</span><span> (2008) with my nephew. Still the best opening act.</span></div>
+</article></div>
+<div data-testid="cellInnerDiv"><article data-testid="tweet" role="article" data-expect="show">
+ <div data-testid="User-Name"><span class="name">Mei Lin</span><span class="handle">@meilin</span></div>
+ <div data-testid="tweetText" lang="en"><span>Our bookclub picked a 900 page novel. Send help.</span></div>
+</article></div>
+<div data-testid="cellInnerDiv"><article data-testid="tweet" role="article" data-expect="hide">
+ <div data-testid="User-Name"><span class="name">Jo Brennan</span><span class="handle">@jobren</span></div>
+ <div data-testid="tweetText" lang="en"><span>Quoting this because same.</span></div>
+ <div role="link"><div data-testid="User-Name"><span class="name">Ade</span></div>
+  <div data-testid="tweetText" lang="en"><span>Who else is reading Middlemarch for the winter </span><a href="/hashtag/bookclub">#BookClub</a><span>?</span></div></div>
+</article></div>
+<div data-testid="cellInnerDiv"><article data-testid="tweet" role="article" data-expect="hide">
+ <div data-testid="User-Name"><span class="name">Priya</span><span class="handle">@priya</span></div>
+ <div data-testid="tweetPhoto"><img alt="A pot of lentil stew on a stove" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="></div>
+</article></div>
+<div data-testid="cellInnerDiv"><article data-testid="tweet" role="article" data-expect="show">
+ <div data-testid="User-Name"><span class="name">Tom</span><span class="handle">@tom</span></div>
+ <div data-testid="tweetText" lang="en"><span>Lentils are on offer at the market today.</span></div>
+</article></div>
+</div></section></div>
+</main></body></html>

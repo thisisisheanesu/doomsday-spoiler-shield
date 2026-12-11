@@ -1,0 +1,32 @@
+# Build output (rebuilt from the sources in this repository; holds list content)
+node_modules/
+tools/tester/site/
+tools/tester/web/dist/
+tools/tester/web/public/clf/
+tools/tester/web/.tmp-work/
+tools/tester/demo/demo.mp4
+tools/tester/demo/tmp-take/
+tools/extension/dist/
+tools/extension/dist-test/
+tools/extension/*.zip
+tools/edge/.bin/
+tools/edge/.bench/
+tools/edge/supabase/functions/
+tools/edge/supabase/.temp/
+models/*/onnx/*.part
+
+# Python, editors, OS
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+
+# Never commit credentials or machine-local settings
+.env
+.env.*
+*.pem
+*.key

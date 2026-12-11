@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "event": "avengers_doomsday",
+ "max_size": 100000,
+ "profiles": {
+  "blind": [
+   "balanced",
+   "cautious",
+   "maximum_protection",
+   "minimal_collateral"
+  ],
+  "official": [
+   "balanced",
+   "cautious",
+   "maximum_protection",
+   "minimal_collateral"
+  ]
+ }
+}

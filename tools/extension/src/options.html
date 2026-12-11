@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spoiler Shield: options</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+body{font-size:17px}
+main{max-width:760px;margin:0 auto;padding:36px 24px 40px}
+h1{font-size:40px;margin-bottom:6px}
+.lede{color:var(--ink2);font-size:19px;margin:8px 0 26px}
+.panel{position:relative;margin:0 0 22px;padding:20px 22px 22px;background:linear-gradient(180deg,rgba(26,40,33,.75),rgba(13,21,17,.82));
+ border:1px solid rgba(201,162,74,.38);box-shadow:inset 0 0 0 5px rgba(7,11,9,.85),inset 0 0 0 6px rgba(201,162,74,.18),0 18px 40px rgba(0,0,0,.35)}
+.panel h2{font:600 14px/1.2 var(--display);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-hi);margin:0 0 4px}
+.panel .sub{color:var(--ink3);font-size:15.5px;margin:0 0 14px}
+.opt{display:grid;grid-template-columns:22px 1fr;gap:2px 10px;align-items:start;padding:6px 0;cursor:pointer}
+.opt input{margin:4px 0 0;width:17px;height:17px;accent-color:var(--gold)}
+.opt b{font-weight:600}
+.opt span{grid-column:2;color:var(--ink3);font-size:15px;line-height:1.4}
+.reveal b{color:var(--blood-hi)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2px 20px}
+textarea,input[type=date],select{width:100%;font:400 15px/1.45 var(--sans);color:var(--ink);background:#08100c;border:1px solid var(--line);padding:9px 11px;border-radius:0}
+textarea{min-height:110px;resize:vertical}
+textarea:focus,input[type=date]:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,74,.25)}
+label.field{display:block;margin:12px 0 4px;font:600 12px/1 var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.actions{display:flex;align-items:center;gap:16px;margin:8px 0 0}
+#saved{color:var(--ink2);font-style:italic}
+.privacy p{margin:0 0 10px;color:var(--ink2)}
+.privacy ul{margin:0;padding-left:20px;color:var(--ink2)}
+@media (max-width:600px){.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+ <p class="kicker">Avengers: Doomsday &middot; 18 December 2026</p>
+ <h1>The Spoiler <em>Shield</em></h1>
+ <p class="lede">Options. Changes apply to open tabs straight away.</p>
+
+ <section class="panel">
+  <h2>What the list knows</h2>
+  <p class="sub">Which ranked list the shield uses.</p>
+  <label class="opt"><input type="radio" name="source" value="official"><b>Franchise and official marketing</b><span>Knows the franchise and what the trailers, teasers and cast announcements have shown, so announced names rank first. The default.</span></label>
+  <label class="opt"><input type="radio" name="source" value="blind"><b>Franchise knowledge only</b><span>Ignores the marketing for this film and ranks the whole franchise by how central each name is. Better at unannounced names.</span></label>
+  <label class="field" for="strength">Strength</label>
+  <select id="strength">
+   <option value="gentle">Gentle: leaves everyday words alone, catches less</option>
+   <option value="standard">Standard: good coverage, a little collateral</option>
+   <option value="relentless">Relentless: blocks the most, some unrelated posts too</option>
+   <option value="minimal">Minimal: only very specific words</option>
+  </select>
+  <label class="field" for="size">List length</label>
+  <select id="size">
+   <option value="200">Top 200 words</option>
+   <option value="1000">Top 1,000 words (default)</option>
+   <option value="10000">Top 10,000 words</option>
+   <option value="100000">Everything: 100,000 words</option>
+  </select>
+  <label class="opt" style="margin-top:12px"><input type="checkbox" id="cast"><b>Cast names</b><span>Also hides posts that mention the surnames of the main cast or short character names, even when the list above does not rank them. On by default.</span></label>
+ </section>
+
+ <section class="panel">
+  <h2>Where it watches</h2>
+  <p class="sub">The shield only runs on these sites. Selectors were checked against test pages, not the live sites, so a site redesign can stop it working there.</p>
+  <div class="grid2" id="sites"></div>
+  <label class="field" for="mastodon-hosts">More Mastodon servers, one per line</label>
+  <textarea id="mastodon-hosts" placeholder="fosstodon.org"></textarea>
+  <label class="opt" style="margin-top:12px"><input type="checkbox" id="generic-enabled"><b>Other sites (generic, off by default)</b><span>Hides anything marked up as an article or comment on the sites listed below. Crude: it may hide more than posts.</span></label>
+  <textarea id="generic-hosts" placeholder="forum.example.org"></textarea>
+  <p class="note">Saving asks Chrome for permission to run on the servers and sites you add, and only those.</p>
+ </section>
+
+ <section class="panel">
+  <h2>How posts are hidden</h2>
+  <label class="opt"><input type="radio" name="mode" value="collapse"><b>Collapse</b><span>A thin "Confiscated" placard takes the post's place, with a button to show just that post.</span></label>
+  <label class="opt"><input type="radio" name="mode" value="remove"><b>Remove</b><span>The post disappears with no trace.</span></label>
+  <label class="opt reveal"><input type="checkbox" id="show-word"><b>Show the word that matched</b><span>This reveals film-specific terms on the placard. Leave it off if you are avoiding spoilers.</span></label>
+ </section>
+
+ <section class="panel">
+  <h2>Your own words</h2>
+  <p class="sub">One word or phrase per line. Matching is whole-word, the same as the list: "lentil" matches "lentil" and "#lentil", not "lentils".</p>
+  <div class="grid2">
+   <div><label class="field" for="extra">Always hide</label><textarea id="extra" placeholder="extra words of my own"></textarea></div>
+   <div><label class="field" for="allow">Always allow</label><textarea id="allow" placeholder="words that should never hide a post"></textarea>
+    <p class="note">An entry here stops the list or Cast names entry with exactly the same words from hiding anything. It does not affect your own words.</p></div>
+  </div>
+ </section>
+
+ <section class="panel">
+  <h2>When to stop</h2>
+  <label class="field" for="off-after">Suggest turning the shield off after</label>
+  <input type="date" id="off-after">
+  <p class="note">After this date the popup offers to turn the shield off. It never turns itself off.</p>
+ </section>
+
+ <div class="actions"><button class="btn" id="save" type="button">Save</button><span id="saved" role="status"></span></div>
+
+ <section class="panel privacy" style="margin-top:28px">
+  <h2>Privacy</h2>
+  <p>The Spoiler Shield makes no network requests. The word lists are files inside the extension, and every post is checked inside your browser.</p>
+  <ul>
+   <li>Nothing you read, nothing it hides and none of your settings leave your browser. There is no analytics, no telemetry and no account.</li>
+   <li>It does not act on your accounts: it never likes, mutes, blocks, posts or changes any setting on any site. It only hides posts on your screen, and turning it off brings them back.</li>
+   <li>Settings are kept in this browser's extension storage and are deleted when you remove the extension.</li>
+   <li>Permissions: storage (your settings), scripting (to run on extra sites you add) and access to the listed social sites so it can hide posts there.</li>
+  </ul>
+ </section>
+ <p class="foot"><b>Unofficial fan tool, not affiliated with Marvel or Disney.</b></p>
+</main>
+<script src="settings.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

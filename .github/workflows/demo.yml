@@ -1,0 +1,132 @@
+name: demo
+
+# Re-films the tester demo (tools/tester/demo/demo.jsonl) with kaviri whenever the tester or the
+# demo script changes, and on demand (Actions tab, "Run workflow"). Everything it needs is in this
+# repository: the web app is built with npm, the smart model files come from models/ (or, if the
+# ONNX files are not committed, from the Hugging Face repositories named in models/models.json),
+# and the static site is written from the compact lists in lists/compact/ by a standard-library
+# Python script. On a push to main or a manual run the new GIF, poster and README section are
+# committed; on a pull request kaviri comments with a preview instead.
+# tools/tester/demo/record.sh does the same on a laptop.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/tester/**"
+      - "!tools/tester/demo/demo.gif"
+      - "!tools/tester/demo/demo-poster.png"
+      - ".github/workflows/demo.yml"
+  pull_request:
+    paths:
+      - "tools/tester/**"
+      - ".github/workflows/demo.yml"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: tester-demo-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: tools/tester/web/package-lock.json
+
+      - name: Install ffmpeg
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+
+      - name: Build the web app
+        run: |
+          set -euo pipefail
+          (cd tools/tester/web && npm ci)
+          python tools/tester/clf_setup.py
+          (cd tools/tester/web && npm run build)
+
+      - name: Build the static site
+        run: python tools/tester/build_static.py
+
+      - name: Serve it
+        run: |
+          set -euo pipefail
+          python -m http.server 8777 --bind 127.0.0.1 --directory tools/tester/site >/dev/null 2>&1 &
+          for _ in $(seq 1 80); do curl -sf http://127.0.0.1:8777/ >/dev/null && exit 0; sleep 0.25; done
+          echo "the static site did not come up"; exit 1
+
+      - name: Film the demo
+        uses: kaviridev/kaviri@v1
+        with:
+          script: tools/tester/demo/demo.jsonl
+          out: tools/tester/demo/demo.mp4
+          preset: readme
+          background: none
+          # one capture pixel per video pixel: the README GIF is 600 px wide, and software WebGL
+          # at 2x makes every frame of the 3D mask several times slower to paint
+          scale: "1"
+          slowmo: "2"
+          chromium-args: --enable-unsafe-swiftshader
+          artifact-name: tester-demo
+          comment: ${{ github.event_name == 'pull_request' }}
+
+      - name: Check it is a real video that moves
+        env:
+          OUT: tools/tester/demo/demo.mp4
+        run: |
+          set -euo pipefail
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 -i "$OUT")
+          echo "duration: ${dur}s"
+          awk -v d="$dur" 'BEGIN { exit (d > 2.0) ? 0 : 1 }' || { echo "recording is too short to be real"; exit 1; }
+          ffmpeg -nostdin -v error -y -ss 0.5 -i "$OUT" -frames:v 1 "$RUNNER_TEMP/first.png"
+          ffmpeg -nostdin -v error -y -sseof -0.5 -i "$OUT" -frames:v 1 "$RUNNER_TEMP/last.png"
+          ffmpeg -nostdin -v error -i "$RUNNER_TEMP/first.png" -i "$RUNNER_TEMP/last.png" \
+            -lavfi "psnr=stats_file=$RUNNER_TEMP/psnr.log" -f null -
+          psnr=$(sed -n 's/.*psnr_avg:\([^ ]*\).*/\1/p' "$RUNNER_TEMP/psnr.log" | head -1)
+          echo "first-to-last psnr: ${psnr:-none}"
+          if [ -z "$psnr" ] || [ "$psnr" = "inf" ]; then echo "the take filmed nothing"; exit 1; fi
+          awk -v p="$psnr" 'BEGIN { exit (p + 0 < 50.0) ? 0 : 1 }' || { echo "the take filmed nothing"; exit 1; }
+
+      - name: Cut the GIF and poster
+        run: |
+          set -euo pipefail
+          sh tools/tester/demo/cut.sh tools/tester/demo/demo.mp4 tools/tester/demo
+          python tools/tester/demo/readme_section.py
+          ls -lh tools/tester/demo/demo.gif tools/tester/demo/demo-poster.png
+
+      - name: Safety check
+        run: python scripts/check_release.py
+
+      # GITHUB_TOKEN pushes do not start workflows, so this commit cannot loop.
+      - name: Commit it
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          files="tools/tester/demo/demo.gif tools/tester/demo/demo-poster.png README.md"
+          if git diff --quiet -- $files && [ -z "$(git ls-files --others --exclude-standard -- $files)" ]; then
+            echo "demo unchanged"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $files
+          git commit -m "Re-film the tester demo (${GITHUB_SHA::7})"
+          git pull --rebase --quiet origin "${GITHUB_REF_NAME}"
+          git push --quiet origin "HEAD:${GITHUB_REF_NAME}"

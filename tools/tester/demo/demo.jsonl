@@ -1,0 +1,31 @@
+# Spoiler Shield tester demo, filmed by kaviri (kaviri.dev). Serve tools/tester/site/ on 127.0.0.1:8777 first;
+# record.sh does that. Every post is invented: the film posts are obvious jokes and guesses, not leaks. The matched
+# words stay hidden (reveal is off). It films the defaults a first visit gets: Word list, Balanced, 200 words, Cast
+# names on (the URL flags only pin them, so a remembered choice in the recorder's profile cannot change the take).
+# After each Add post click the camera turns to the mask, so the lightning is in frame.
+{"op": "navigate", "url": "http://127.0.0.1:8777/?filter=list&extras=cast"}
+{"op": "wait", "selector": "#composer", "timeout_ms": 30000}
+{"op": "wait", "selector": "[data-mask-state=\"live\"], [data-mask-state=\"poster\"]", "timeout_ms": 120000}
+{"op": "wait", "ms": 1500}
+{"op": "start_recording"}
+{"op": "wait", "ms": 900}
+{"op": "type", "selector": "#composer", "text": "Soup night.", "typewriter_ms": 6}
+{"op": "press", "key": "Enter"}
+{"op": "wait", "selector": "[data-status=\"shown\"]", "timeout_ms": 30000}
+{"op": "wait", "ms": 700}
+{"op": "type", "selector": "#composer", "text": "Friday tickets, going in costume.", "typewriter_ms": 6}
+{"op": "press", "key": "Enter"}
+{"op": "wait", "ms": 900}
+{"op": "type", "selector": "#composer", "text": "Joke theory: Tobey dies in the third act.", "typewriter_ms": 6}
+{"op": "click", "selector": "#add"}
+{"op": "hover", "selector": "[aria-label=\"Provoke the mask\"]", "at": [0.5, 0.35], "ms": 250}
+{"op": "wait", "selector": "[data-status=\"hidden\"]", "timeout_ms": 30000}
+{"op": "wait", "ms": 1800}
+{"op": "click", "selector": "#add"}
+{"op": "hover", "selector": "[aria-label=\"Provoke the mask\"]", "at": [0.5, 0.35], "ms": 250}
+{"op": "wait", "ms": 1600}
+{"op": "hover", "selector": "[data-status=\"hidden\"]", "ms": 700}
+{"op": "wait", "ms": 2400}
+{"op": "click", "selector": "[data-status=\"hidden\"] button[aria-label=\"Peek at this post\"]"}
+{"op": "wait", "ms": 2200}
+{"op": "stop_recording"}

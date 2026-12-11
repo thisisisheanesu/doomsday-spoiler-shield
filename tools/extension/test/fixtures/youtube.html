@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fixture: YouTube</title><link rel="stylesheet" href="_style.css"></head>
+<body><main><header class="fx">YouTube home and comments</header>
+<ytd-rich-grid-renderer><div id="contents">
+<ytd-rich-item-renderer data-expect="hide"><div id="content"><a id="video-title-link" title="Ten minute lentil curry" href="#"><yt-formatted-string id="video-title">Ten minute lentil curry</yt-formatted-string></a></div></ytd-rich-item-renderer>
+<ytd-rich-item-renderer data-expect="show"><div id="content"><a id="video-title-link" title="Fixing a squeaky door hinge" href="#"><yt-formatted-string id="video-title">Fixing a squeaky door hinge</yt-formatted-string></a></div></ytd-rich-item-renderer>
+<ytd-rich-item-renderer data-expect="hide"><yt-lockup-view-model><div class="yt-lockup-metadata-view-model"><h3><a class="yt-lockup-metadata-view-model__title" href="#">Iron Man (2008) retrospective</a></h3></div></yt-lockup-view-model></ytd-rich-item-renderer>
+</div></ytd-rich-grid-renderer>
+<ytd-comments id="comments"><ytd-comment-thread-renderer>
+<ytd-comment-view-model data-expect="show"><div id="body"><a id="author-text">@lentilhead</a><yt-attributed-string id="content-text"><span>Great video, thanks for the clear steps.</span></yt-attributed-string></div></ytd-comment-view-model>
+<ytd-comment-view-model data-expect="hide"><div id="body"><a id="author-text">@cook</a><yt-attributed-string id="content-text"><span>Made this with sourdough on the side, perfect.</span></yt-attributed-string></div></ytd-comment-view-model>
+</ytd-comment-thread-renderer></ytd-comments>
+</main></body></html>

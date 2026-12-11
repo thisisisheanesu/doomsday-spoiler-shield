@@ -1,0 +1,4 @@
+# Build output holds list content (a release artefact): rebuilt, never committed.
+dist/
+dist-test/
+*.zip

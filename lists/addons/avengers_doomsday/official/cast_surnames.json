@@ -1,0 +1,3023 @@
+{
+  "addon": "cast_surnames",
+  "common_word_zipf": 3.5,
+  "event_id": "avengers_doomsday",
+  "k_character": 30,
+  "k_person": 60,
+  "kind": "addon",
+  "note": "Bare surnames of central performers and short names of central characters, an optional extra on top of an entity list. Central = the cast of the franchise's earlier works plus the top units by the lexicon's own centrality score (the counts fitted on historical events), united over this profile and the profiles it contains. Entries that are also common words are left out (see the aggressive variant).",
+  "opt_in": true,
+  "profile": "official",
+  "profiles_united": [
+    "official",
+    "blind"
+  ],
+  "rule": "franchise_cast_union_top_k",
+  "rule_fit_events": [
+    "ant_man_quantumania",
+    "avengers_endgame",
+    "avengers_infinity_war",
+    "black_panther_wakanda_forever",
+    "black_widow",
+    "captain_america_brave_new_world",
+    "captain_marvel",
+    "deadpool_2",
+    "deadpool_and_wolverine",
+    "doctor_strange_multiverse_of_madness",
+    "eternals",
+    "fantastic_four_first_steps",
+    "guardians_of_the_galaxy_vol_3",
+    "shang_chi",
+    "spider_man_across_the_spider_verse",
+    "spider_man_brand_new_day",
+    "spider_man_far_from_home",
+    "spider_man_into_the_spider_verse",
+    "spider_man_no_way_home",
+    "the_marvels",
+    "thor_love_and_thunder",
+    "thunderbolts"
+  ],
+  "terms": [
+    {
+      "background_rate": 6.87554818061495e-06,
+      "centrality_rank": 1,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "downey",
+      "unit_id": "Q165219",
+      "unit_type": "person",
+      "zipf": 3.25
+    },
+    {
+      "background_rate": 1.6712653238126825e-05,
+      "centrality_rank": 2,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "franchise_cast"
+      ],
+      "term": "mackie",
+      "unit_id": "Q511554",
+      "unit_type": "person",
+      "zipf": 2.93
+    },
+    {
+      "background_rate": 5.575541663245805e-06,
+      "centrality_rank": 4,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "pugh",
+      "unit_id": "Q22277803",
+      "unit_type": "person",
+      "zipf": 2.93
+    },
+    {
+      "background_rate": 5.9277278441684535e-06,
+      "centrality_rank": 5,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "hemsworth",
+      "unit_id": "Q54314",
+      "unit_type": "person",
+      "zipf": 3.01
+    },
+    {
+      "background_rate": 5.1129147342958904e-05,
+      "centrality_rank": 7,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "pascal",
+      "unit_id": "Q14752155",
+      "unit_type": "person",
+      "zipf": 3.39
+    },
+    {
+      "background_rate": 2.042172767242045e-05,
+      "centrality_rank": 8,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "franchise_cast"
+      ],
+      "term": "rudd",
+      "unit_id": "Q276525",
+      "unit_type": "person",
+      "zipf": 3.23
+    },
+    {
+      "background_rate": 2.157744663575744e-05,
+      "centrality_rank": 11,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "ramirez",
+      "unit_id": "Q51754587",
+      "unit_type": "person",
+      "zipf": 3.35
+    },
+    {
+      "background_rate": 1.778318353250536e-05,
+      "centrality_rank": 13,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "marsden",
+      "unit_id": "Q485901",
+      "unit_type": "person",
+      "zipf": 3.01
+    },
+    {
+      "background_rate": 8.798894017637493e-06,
+      "centrality_rank": 15,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "feige",
+      "unit_id": "Q515161",
+      "unit_type": "person",
+      "zipf": 2.39
+    },
+    {
+      "background_rate": 1.493031600525671e-06,
+      "centrality_rank": 16,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "bachrach",
+      "unit_id": "Q1279993",
+      "unit_type": "person",
+      "zipf": 1.78
+    },
+    {
+      "background_rate": 3.212975399353883e-06,
+      "centrality_rank": 17,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "mckellen",
+      "unit_id": "Q170510",
+      "unit_type": "person",
+      "zipf": 2.45
+    },
+    {
+      "background_rate": 6.391406415843103e-05,
+      "centrality_rank": 19,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "tatum",
+      "unit_id": "Q212064",
+      "unit_type": "person",
+      "zipf": 3.32
+    },
+    {
+      "background_rate": 3.6937579878798875e-06,
+      "centrality_rank": 22,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "hiddleston",
+      "unit_id": "Q295803",
+      "unit_type": "person",
+      "zipf": 2.55
+    },
+    {
+      "background_rate": 6.316154494924095e-06,
+      "centrality_rank": 23,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "pullman",
+      "unit_id": "Q59830990",
+      "unit_type": "person",
+      "zipf": 3.1
+    },
+    {
+      "background_rate": 4.293806779688183e-06,
+      "centrality_rank": 24,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "grammer",
+      "unit_id": "Q196560",
+      "unit_type": "person",
+      "zipf": 2.67
+    },
+    {
+      "background_rate": 1.1964937529584266e-05,
+      "centrality_rank": 26,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "huerta",
+      "unit_id": "Q6141629",
+      "unit_type": "person",
+      "zipf": 2.61
+    },
+    {
+      "background_rate": 1.2284600488827988e-05,
+      "centrality_rank": 27,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "kamen",
+      "unit_id": "Q16232660",
+      "unit_type": "person",
+      "zipf": 2.63
+    },
+    {
+      "background_rate": 0.00011445892908131177,
+      "centrality_rank": 28,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "cumming",
+      "unit_id": "Q316629",
+      "unit_type": "person",
+      "zipf": 3.21
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 29,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "romijn",
+      "unit_id": "Q202792",
+      "unit_type": "person",
+      "zipf": 1.66
+    },
+    {
+      "background_rate": 2.9801951016896684e-06,
+      "centrality_rank": 30,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "franchise_cast"
+      ],
+      "term": "atwell",
+      "unit_id": "Q234959",
+      "unit_type": "person",
+      "zipf": 2.4
+    },
+    {
+      "background_rate": 6.841851702098144e-06,
+      "centrality_rank": 32,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "franchise_cast"
+      ],
+      "term": "russo",
+      "unit_id": "Q20675767",
+      "unit_type": "person",
+      "zipf": 3.24
+    },
+    {
+      "background_rate": 1.5787385041067077e-06,
+      "centrality_rank": 33,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "cadena",
+      "unit_id": "Q41796284",
+      "unit_type": "person",
+      "zipf": 2.03
+    },
+    {
+      "background_rate": 5.140989927646626e-06,
+      "centrality_rank": 34,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "esposito",
+      "unit_id": "Q23409539",
+      "unit_type": "person",
+      "zipf": 2.84
+    },
+    {
+      "background_rate": 3.354746006567064e-06,
+      "centrality_rank": 36,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "ruffalo",
+      "unit_id": "Q41422",
+      "unit_type": "person",
+      "zipf": 2.48
+    },
+    {
+      "background_rate": 1.493031369909516e-06,
+      "centrality_rank": 38,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "fingaz",
+      "unit_id": "Q704742",
+      "unit_type": "person",
+      "zipf": 1.36
+    },
+    {
+      "background_rate": 1.4930249466477799e-06,
+      "centrality_rank": 39,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "franchise_cast"
+      ],
+      "term": "mcfeely",
+      "unit_id": "Q5933887",
+      "unit_type": "person",
+      "zipf": 1.76
+    },
+    {
+      "background_rate": 1.493266637112929e-06,
+      "centrality_rank": 41,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "rosano",
+      "unit_id": "Q2852941",
+      "unit_type": "person",
+      "zipf": 1.13
+    },
+    {
+      "background_rate": 7.06909559130355e-06,
+      "centrality_rank": 43,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "francesco",
+      "unit_id": "Q22261653",
+      "unit_type": "person",
+      "zipf": 3.31
+    },
+    {
+      "background_rate": 8.154707652910522e-06,
+      "centrality_rank": 44,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "steinfeld",
+      "unit_id": "Q231726",
+      "unit_type": "person",
+      "zipf": 2.34
+    },
+    {
+      "background_rate": 1.4930280372638932e-06,
+      "centrality_rank": 45,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "vellani",
+      "unit_id": "Q99774629",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 5.710072482623716e-06,
+      "centrality_rank": 46,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "condor",
+      "unit_id": "Q24250404",
+      "unit_type": "person",
+      "zipf": 2.96
+    },
+    {
+      "background_rate": 2.843741713704646e-06,
+      "centrality_rank": 47,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "fujiwara",
+      "unit_id": "Q1371733",
+      "unit_type": "person",
+      "zipf": 2.37
+    },
+    {
+      "background_rate": 1.4931092512863098e-06,
+      "centrality_rank": 48,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "schreier",
+      "unit_id": "Q6124973",
+      "unit_type": "person",
+      "zipf": 1.84
+    },
+    {
+      "background_rate": 1.4932179784220633e-06,
+      "centrality_rank": 49,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "wuku",
+      "unit_id": "Q21074749",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 6.732826787445483e-06,
+      "centrality_rank": 51,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "johansson",
+      "unit_id": "Q34436",
+      "unit_type": "person",
+      "zipf": 3.21
+    },
+    {
+      "background_rate": 4.343768574570596e-06,
+      "centrality_rank": 52,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "paltrow",
+      "unit_id": "Q34460",
+      "unit_type": "person",
+      "zipf": 2.68
+    },
+    {
+      "background_rate": 6.909225183334556e-06,
+      "centrality_rank": 54,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "ewing",
+      "unit_id": "Q4703791",
+      "unit_type": "person",
+      "zipf": 3.26
+    },
+    {
+      "background_rate": 3.0761472586083066e-05,
+      "centrality_rank": 55,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "portman",
+      "unit_id": "Q37876",
+      "unit_type": "person",
+      "zipf": 3.06
+    },
+    {
+      "background_rate": 1.4930591117842758e-06,
+      "centrality_rank": 56,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "stegman",
+      "unit_id": "Q7384552",
+      "unit_type": "person",
+      "zipf": 1.75
+    },
+    {
+      "background_rate": 7.972631509809268e-05,
+      "centrality_rank": 58,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind"
+      ],
+      "term": "jolie",
+      "unit_id": "Q13909",
+      "unit_type": "person",
+      "zipf": 3.37
+    },
+    {
+      "background_rate": 4.9449827412643455e-06,
+      "centrality_rank": 61,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "renner",
+      "unit_id": "Q23365",
+      "unit_type": "person",
+      "zipf": 2.8
+    },
+    {
+      "background_rate": 0.0002043131403848158,
+      "centrality_rank": 62,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "musk",
+      "unit_id": "Q317521",
+      "unit_type": "person",
+      "zipf": 3.49
+    },
+    {
+      "background_rate": 5.709435905378715e-06,
+      "centrality_rank": 63,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "pfeiffer",
+      "unit_id": "Q159778",
+      "unit_type": "person",
+      "zipf": 2.96
+    },
+    {
+      "background_rate": 1.9666115447943293e-05,
+      "centrality_rank": 67,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "mussolini",
+      "unit_id": "Q23559",
+      "unit_type": "person",
+      "zipf": 3.16
+    },
+    {
+      "background_rate": 2.9800099714147587e-06,
+      "centrality_rank": 68,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "dinklage",
+      "unit_id": "Q310937",
+      "unit_type": "person",
+      "zipf": 2.4
+    },
+    {
+      "background_rate": 5.4775832471115405e-06,
+      "centrality_rank": 70,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "redford",
+      "unit_id": "Q59215",
+      "unit_type": "person",
+      "zipf": 2.91
+    },
+    {
+      "background_rate": 2.1837141161786854e-05,
+      "centrality_rank": 71,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "olsen",
+      "unit_id": "Q234644",
+      "unit_type": "person",
+      "zipf": 3.38
+    },
+    {
+      "background_rate": 1.6288170886637954e-05,
+      "centrality_rank": 73,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "elba",
+      "unit_id": "Q342604",
+      "unit_type": "person",
+      "zipf": 2.9
+    },
+    {
+      "background_rate": 3.5956585965006904e-06,
+      "centrality_rank": 74,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "blanchett",
+      "unit_id": "Q80966",
+      "unit_type": "person",
+      "zipf": 2.53
+    },
+    {
+      "background_rate": 2.6312429271751434e-06,
+      "centrality_rank": 76,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "saldana",
+      "unit_id": "Q190162",
+      "unit_type": "person",
+      "zipf": 2.32
+    },
+    {
+      "background_rate": 5.140989927646626e-06,
+      "centrality_rank": 77,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "cumberbatch",
+      "unit_id": "Q244674",
+      "unit_type": "person",
+      "zipf": 2.84
+    },
+    {
+      "background_rate": 4.905563959743214e-06,
+      "centrality_rank": 78,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "condon",
+      "unit_id": "Q257625",
+      "unit_type": "person",
+      "zipf": 2.79
+    },
+    {
+      "background_rate": 2.505665547715324e-06,
+      "centrality_rank": 79,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "boseman",
+      "unit_id": "Q5066520",
+      "unit_type": "person",
+      "zipf": 2.29
+    },
+    {
+      "background_rate": 1.4984811316948378e-06,
+      "centrality_rank": 80,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "delpy",
+      "unit_id": "Q110462",
+      "unit_type": "person",
+      "zipf": 1.74
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 82,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "smulders",
+      "unit_id": "Q200566",
+      "unit_type": "person",
+      "zipf": 1.92
+    },
+    {
+      "background_rate": 2.2241152720157178e-05,
+      "centrality_rank": 83,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "garfield",
+      "unit_id": "Q23891",
+      "unit_type": "person",
+      "zipf": 3.43
+    },
+    {
+      "background_rate": 3.83978419603605e-06,
+      "centrality_rank": 84,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "cheadle",
+      "unit_id": "Q272019",
+      "unit_type": "person",
+      "zipf": 2.58
+    },
+    {
+      "background_rate": 2.157782434888755e-05,
+      "centrality_rank": 85,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "larson",
+      "unit_id": "Q29328",
+      "unit_type": "person",
+      "zipf": 3.35
+    },
+    {
+      "background_rate": 4.994212102000065e-06,
+      "centrality_rank": 87,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "stallone",
+      "unit_id": "Q40026",
+      "unit_type": "person",
+      "zipf": 2.81
+    },
+    {
+      "background_rate": 6.862918335343165e-06,
+      "centrality_rank": 93,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "toro",
+      "unit_id": "Q193668",
+      "unit_type": "person",
+      "zipf": 3.24
+    },
+    {
+      "background_rate": 7.151664290185377e-06,
+      "centrality_rank": 94,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "serkis",
+      "unit_id": "Q206922",
+      "unit_type": "person",
+      "zipf": 2.26
+    },
+    {
+      "background_rate": 3.545406700310687e-06,
+      "centrality_rank": 95,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "gillan",
+      "unit_id": "Q231237",
+      "unit_type": "person",
+      "zipf": 2.52
+    },
+    {
+      "background_rate": 1.9535761787982662e-05,
+      "centrality_rank": 98,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "depp",
+      "unit_id": "Q37175",
+      "unit_type": "person",
+      "zipf": 3.15
+    },
+    {
+      "background_rate": 2.9326810922721e-06,
+      "centrality_rank": 100,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "brolin",
+      "unit_id": "Q41396",
+      "unit_type": "person",
+      "zipf": 2.39
+    },
+    {
+      "background_rate": 5.709435905378715e-06,
+      "centrality_rank": 101,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "bautista",
+      "unit_id": "Q44158",
+      "unit_type": "person",
+      "zipf": 2.96
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 102,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "gurira",
+      "unit_id": "Q636653",
+      "unit_type": "person",
+      "zipf": 1.7
+    },
+    {
+      "background_rate": 4.845873025816175e-06,
+      "centrality_rank": 104,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "theron",
+      "unit_id": "Q80046",
+      "unit_type": "person",
+      "zipf": 2.78
+    },
+    {
+      "background_rate": 1.8602936975190638e-05,
+      "centrality_rank": 109,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "coon",
+      "unit_id": "Q17317909",
+      "unit_type": "person",
+      "zipf": 3.07
+    },
+    {
+      "background_rate": 4.544472315577051e-06,
+      "centrality_rank": 113,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "swinton",
+      "unit_id": "Q200534",
+      "unit_type": "person",
+      "zipf": 2.72
+    },
+    {
+      "background_rate": 1.4930188101586565e-06,
+      "centrality_rank": 114,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "skarsgard",
+      "unit_id": "Q208667",
+      "unit_type": "person",
+      "zipf": 1.84
+    },
+    {
+      "background_rate": 6.22941301560824e-06,
+      "centrality_rank": 115,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "bassett",
+      "unit_id": "Q232120",
+      "unit_type": "person",
+      "zipf": 3.08
+    },
+    {
+      "background_rate": 1.493336335600259e-06,
+      "centrality_rank": 116,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "bettany",
+      "unit_id": "Q242707",
+      "unit_type": "person",
+      "zipf": 1.96
+    },
+    {
+      "background_rate": 2.1192103284407474e-06,
+      "centrality_rank": 118,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "spader",
+      "unit_id": "Q296928",
+      "unit_type": "person",
+      "zipf": 2.19
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 123,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "pralgo",
+      "unit_id": "Q3938395",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 4.943950233628402e-06,
+      "centrality_rank": 125,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "lazar",
+      "unit_id": "Q4662186",
+      "unit_type": "person",
+      "zipf": 2.8
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 127,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "skolimowski",
+      "unit_id": "Q51530",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 6.387078488108498e-06,
+      "centrality_rank": 128,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "zuk",
+      "unit_id": "Q65979600",
+      "unit_type": "person",
+      "zipf": 1.93
+    },
+    {
+      "background_rate": 7.247733785144267e-06,
+      "centrality_rank": 130,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kaplan",
+      "unit_id": "Q18638584",
+      "unit_type": "person",
+      "zipf": 3.37
+    },
+    {
+      "background_rate": 1.766971582745672e-05,
+      "centrality_rank": 131,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "jeong",
+      "unit_id": "Q440910",
+      "unit_type": "person",
+      "zipf": 3.0
+    },
+    {
+      "background_rate": 6.858280592223186e-06,
+      "centrality_rank": 143,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kole",
+      "unit_id": "Q1454229",
+      "unit_type": "person",
+      "zipf": 2.22
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 145,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "krynke",
+      "unit_id": "Q1471009",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.0215196029855068e-05,
+      "centrality_rank": 157,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "tomei",
+      "unit_id": "Q191828",
+      "unit_type": "person",
+      "zipf": 2.17
+    },
+    {
+      "background_rate": 1.4930708418993181e-06,
+      "centrality_rank": 159,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "dabula",
+      "unit_id": "Q20090538",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 160,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "manamela",
+      "unit_id": "Q20195126",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 161,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "clohessy",
+      "unit_id": "Q2126049",
+      "unit_type": "person",
+      "zipf": 1.56
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 164,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "cardellini",
+      "unit_id": "Q234204",
+      "unit_type": "person",
+      "zipf": 1.56
+    },
+    {
+      "background_rate": 1.4934426813103252e-06,
+      "centrality_rank": 166,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "agutter",
+      "unit_id": "Q234883",
+      "unit_type": "person",
+      "zipf": 1.58
+    },
+    {
+      "background_rate": 4.915903489446751e-06,
+      "centrality_rank": 168,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "waititi",
+      "unit_id": "Q2388576",
+      "unit_type": "person",
+      "zipf": 2.05
+    },
+    {
+      "background_rate": 2.674956377775058e-06,
+      "centrality_rank": 169,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "greenblatt",
+      "unit_id": "Q23928895",
+      "unit_type": "person",
+      "zipf": 2.33
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 171,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "batalon",
+      "unit_id": "Q26213909",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.5022917856225338e-06,
+      "centrality_rank": 174,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "jasin",
+      "unit_id": "Q26758892",
+      "unit_type": "person",
+      "zipf": 1.45
+    },
+    {
+      "background_rate": 1.4942009939852979e-06,
+      "centrality_rank": 177,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "deila",
+      "unit_id": "Q28051431",
+      "unit_type": "person",
+      "zipf": 1.71
+    },
+    {
+      "background_rate": 2.892564761375e-06,
+      "centrality_rank": 180,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "favreau",
+      "unit_id": "Q295964",
+      "unit_type": "person",
+      "zipf": 2.38
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 183,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "klementieff",
+      "unit_id": "Q3395911",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.493194539885961e-06,
+      "centrality_rank": 202,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "thurmon",
+      "unit_id": "Q65966466",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4932805247295175e-06,
+      "centrality_rank": 203,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "tembe",
+      "unit_id": "Q66026021",
+      "unit_type": "person",
+      "zipf": 1.55
+    },
+    {
+      "background_rate": 1.4930139433304924e-06,
+      "centrality_rank": 205,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "eckhouse",
+      "unit_id": "Q726154",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 7.413868744106602e-06,
+      "centrality_rank": 209,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "gregg",
+      "unit_id": "Q113206",
+      "unit_type": "person",
+      "zipf": 3.43
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 216,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kasumba",
+      "unit_id": "Q1429374",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930671542023918e-06,
+      "centrality_rank": 217,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "sixtos",
+      "unit_id": "Q16154102",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 6.683308382605658e-06,
+      "centrality_rank": 218,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "lawlor",
+      "unit_id": "Q16216818",
+      "unit_type": "person",
+      "zipf": 2.22
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 219,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "darbinyan",
+      "unit_id": "Q16370855",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 226,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "morgese",
+      "unit_id": "Q17306087",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 237,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "khoroshko",
+      "unit_id": "Q21334737",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 243,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "ledwaba",
+      "unit_id": "Q28036200",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 3.1620285975262538e-06,
+      "centrality_rank": 244,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "rosemont",
+      "unit_id": "Q2892219",
+      "unit_type": "person",
+      "zipf": 2.44
+    },
+    {
+      "background_rate": 1.5544049472725095e-06,
+      "centrality_rank": 250,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "ferrigno",
+      "unit_id": "Q313306",
+      "unit_type": "person",
+      "zipf": 2.02
+    },
+    {
+      "background_rate": 2.7605601741343174e-06,
+      "centrality_rank": 252,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "hargrave",
+      "unit_id": "Q35481192",
+      "unit_type": "person",
+      "zipf": 2.35
+    },
+    {
+      "background_rate": 4.092723679562977e-06,
+      "centrality_rank": 254,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "slattery",
+      "unit_id": "Q374346",
+      "unit_type": "person",
+      "zipf": 2.63
+    },
+    {
+      "background_rate": 6.910934876152526e-06,
+      "centrality_rank": 259,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "gunn",
+      "unit_id": "Q431753",
+      "unit_type": "person",
+      "zipf": 3.26
+    },
+    {
+      "background_rate": 2.19013750979164e-06,
+      "centrality_rank": 266,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "boothe",
+      "unit_id": "Q503027",
+      "unit_type": "person",
+      "zipf": 2.21
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 268,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kretschmann",
+      "unit_id": "Q57614",
+      "unit_type": "person",
+      "zipf": 1.22
+    },
+    {
+      "background_rate": 5.099049237090554e-06,
+      "centrality_rank": 270,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kalu",
+      "unit_id": "Q64391846",
+      "unit_type": "person",
+      "zipf": 2.07
+    },
+    {
+      "background_rate": 3.6401136510154945e-05,
+      "centrality_rank": 271,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "luca",
+      "unit_id": "Q66025212",
+      "unit_type": "person",
+      "zipf": 3.38
+    },
+    {
+      "background_rate": 1.8530432234879972e-05,
+      "centrality_rank": 273,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "lim",
+      "unit_id": "Q66025508",
+      "unit_type": "person",
+      "zipf": 3.33
+    },
+    {
+      "background_rate": 1.8336315180688306e-05,
+      "centrality_rank": 274,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "yeo",
+      "unit_id": "Q66025614",
+      "unit_type": "person",
+      "zipf": 3.01
+    },
+    {
+      "background_rate": 1.778318353250536e-05,
+      "centrality_rank": 275,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "beasley",
+      "unit_id": "Q66025879",
+      "unit_type": "person",
+      "zipf": 3.01
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 277,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "gaduka",
+      "unit_id": "Q66026165",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4952118022171334e-06,
+      "centrality_rank": 278,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "hashe",
+      "unit_id": "Q66026290",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930350980534473e-06,
+      "centrality_rank": 279,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kumalo",
+      "unit_id": "Q66026343",
+      "unit_type": "person",
+      "zipf": 1.14
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 281,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "acheampong",
+      "unit_id": "Q66026462",
+      "unit_type": "person",
+      "zipf": 1.41
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 282,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "anyanwu",
+      "unit_id": "Q66026530",
+      "unit_type": "person",
+      "zipf": 1.12
+    },
+    {
+      "background_rate": 1.4933613823857401e-06,
+      "centrality_rank": 285,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kweon",
+      "unit_id": "Q66026868",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4936685719716614e-06,
+      "centrality_rank": 288,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "hewlitt",
+      "unit_id": "Q66026998",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 289,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "matovski",
+      "unit_id": "Q66027034",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.7038290767345066e-06,
+      "centrality_rank": 290,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "noce",
+      "unit_id": "Q66027081",
+      "unit_type": "person",
+      "zipf": 1.56
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 291,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "richetta",
+      "unit_id": "Q66027125",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 6.104262310809787e-06,
+      "centrality_rank": 292,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "ruff",
+      "unit_id": "Q66027168",
+      "unit_type": "person",
+      "zipf": 3.05
+    },
+    {
+      "background_rate": 2.4328945109271947e-06,
+      "centrality_rank": 296,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "aird",
+      "unit_id": "Q66027411",
+      "unit_type": "person",
+      "zipf": 2.25
+    },
+    {
+      "background_rate": 1.4930412583421567e-06,
+      "centrality_rank": 297,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "ganderton",
+      "unit_id": "Q6900353",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 2.599132657332573e-06,
+      "centrality_rank": 298,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "sanada",
+      "unit_id": "Q705522",
+      "unit_type": "person",
+      "zipf": 2.31
+    },
+    {
+      "background_rate": 6.357407934120486e-06,
+      "centrality_rank": 300,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "notary",
+      "unit_id": "Q7704857",
+      "unit_type": "person",
+      "zipf": 3.11
+    },
+    {
+      "background_rate": 1.4930154153170504e-06,
+      "centrality_rank": 301,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "espensen",
+      "unit_id": "Q7801211",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 3.163126330059071e-06,
+      "centrality_rank": 305,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "grillo",
+      "unit_id": "Q918616",
+      "unit_type": "person",
+      "zipf": 2.44
+    },
+    {
+      "background_rate": 1.9349509664137984e-06,
+      "centrality_rank": 310,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "simpkins",
+      "unit_id": "Q545357",
+      "unit_type": "person",
+      "zipf": 2.14
+    },
+    {
+      "background_rate": 1.7325154341853948e-06,
+      "centrality_rank": 322,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "marquand",
+      "unit_id": "Q7369490",
+      "unit_type": "person",
+      "zipf": 2.08
+    },
+    {
+      "background_rate": 1.493280393080528e-06,
+      "centrality_rank": 324,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "benko",
+      "unit_id": "Q35102351",
+      "unit_type": "person",
+      "zipf": 1.68
+    },
+    {
+      "background_rate": 1.4930507933486494e-06,
+      "centrality_rank": 326,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "swoboda",
+      "unit_id": "Q16193331",
+      "unit_type": "person",
+      "zipf": 1.79
+    },
+    {
+      "background_rate": 1.65775881951708e-05,
+      "centrality_rank": 329,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "posey",
+      "unit_id": "Q21155088",
+      "unit_type": "person",
+      "zipf": 2.92
+    },
+    {
+      "background_rate": 1.4931153554346129e-06,
+      "centrality_rank": 338,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "denisof",
+      "unit_id": "Q366322",
+      "unit_type": "person",
+      "zipf": 1.02
+    },
+    {
+      "background_rate": 4.307955107689652e-06,
+      "centrality_rank": 344,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "arcy",
+      "unit_id": "Q717194",
+      "unit_type": "person",
+      "zipf": 2.67
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 354,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "gjokaj",
+      "unit_id": "Q1323408",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930472445701012e-06,
+      "centrality_rank": 364,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "fuhrmann",
+      "unit_id": "Q16240563",
+      "unit_type": "person",
+      "zipf": 1.63
+    },
+    {
+      "background_rate": 1.4948642998997674e-06,
+      "centrality_rank": 389,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "dizon",
+      "unit_id": "Q20973713",
+      "unit_type": "person",
+      "zipf": 1.62
+    },
+    {
+      "background_rate": 1.3181047770993271e-05,
+      "centrality_rank": 397,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "pickens",
+      "unit_id": "Q21515064",
+      "unit_type": "person",
+      "zipf": 2.69
+    },
+    {
+      "background_rate": 3.0724767205308983e-06,
+      "centrality_rank": 403,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "mcshane",
+      "unit_id": "Q22943994",
+      "unit_type": "person",
+      "zipf": 2.42
+    },
+    {
+      "background_rate": 1.2279729341113476e-05,
+      "centrality_rank": 412,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "amara",
+      "unit_id": "Q24704244",
+      "unit_type": "person",
+      "zipf": 2.63
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 416,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "chalkley",
+      "unit_id": "Q26702637",
+      "unit_type": "person",
+      "zipf": 1.53
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 420,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "himelstein",
+      "unit_id": "Q2820059",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930279305131754e-06,
+      "centrality_rank": 460,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "riesle",
+      "unit_id": "Q55960462",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.6977350401944463e-06,
+      "centrality_rank": 466,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "rosalina",
+      "unit_id": "Q65966379",
+      "unit_type": "person",
+      "zipf": 2.07
+    },
+    {
+      "background_rate": 4.393457741912311e-06,
+      "centrality_rank": 467,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "mcavoy",
+      "unit_id": "Q65966414",
+      "unit_type": "person",
+      "zipf": 2.69
+    },
+    {
+      "background_rate": 1.4931172145434906e-06,
+      "centrality_rank": 468,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "wedel",
+      "unit_id": "Q65966426",
+      "unit_type": "person",
+      "zipf": 1.82
+    },
+    {
+      "background_rate": 1.4955696245632266e-06,
+      "centrality_rank": 470,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "ribley",
+      "unit_id": "Q65966430",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 2.184455183715277e-05,
+      "centrality_rank": 471,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "jang",
+      "unit_id": "Q65966444",
+      "unit_type": "person",
+      "zipf": 3.38
+    },
+    {
+      "background_rate": 1.8013720980993576e-06,
+      "centrality_rank": 472,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "bobbitt",
+      "unit_id": "Q65966446",
+      "unit_type": "person",
+      "zipf": 2.1
+    },
+    {
+      "background_rate": 4.69294585737931e-06,
+      "centrality_rank": 474,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "elmore",
+      "unit_id": "Q65966469",
+      "unit_type": "person",
+      "zipf": 2.75
+    },
+    {
+      "background_rate": 5.800413861009384e-06,
+      "centrality_rank": 475,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "lutz",
+      "unit_id": "Q65966472",
+      "unit_type": "person",
+      "zipf": 2.98
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 477,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "nikiforov",
+      "unit_id": "Q66124449",
+      "unit_type": "person",
+      "zipf": 1.77
+    },
+    {
+      "background_rate": 2.2083919960868e-05,
+      "centrality_rank": 478,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "wolfe",
+      "unit_id": "Q66124450",
+      "unit_type": "person",
+      "zipf": 3.41
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 479,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "rustagi",
+      "unit_id": "Q66124453",
+      "unit_type": "person",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 2.674956377775058e-06,
+      "centrality_rank": 480,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "komatsu",
+      "unit_id": "Q66124457",
+      "unit_type": "person",
+      "zipf": 2.33
+    },
+    {
+      "background_rate": 3.645179166812664e-06,
+      "centrality_rank": 483,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "vecchio",
+      "unit_id": "Q66124466",
+      "unit_type": "person",
+      "zipf": 2.54
+    },
+    {
+      "background_rate": 6.184316704339344e-06,
+      "centrality_rank": 486,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "robins",
+      "unit_id": "Q66124474",
+      "unit_type": "person",
+      "zipf": 3.07
+    },
+    {
+      "background_rate": 6.590567892268782e-06,
+      "centrality_rank": 489,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "gorman",
+      "unit_id": "Q7146584",
+      "unit_type": "person",
+      "zipf": 3.17
+    },
+    {
+      "background_rate": 2.5509537059279355e-06,
+      "centrality_rank": 496,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "mulvey",
+      "unit_id": "Q932490",
+      "unit_type": "person",
+      "zipf": 2.3
+    },
+    {
+      "background_rate": 7.247733785144267e-06,
+      "centrality_rank": 517,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "mcgee",
+      "unit_id": "Q26758883",
+      "unit_type": "person",
+      "zipf": 3.37
+    },
+    {
+      "background_rate": 1.5187982885446633e-06,
+      "centrality_rank": 548,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "starlin",
+      "unit_id": "Q1376982",
+      "unit_type": "person",
+      "zipf": 2.01
+    },
+    {
+      "background_rate": 1.4981612336157402e-06,
+      "centrality_rank": 549,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "tigar",
+      "unit_id": "Q1447126",
+      "unit_type": "person",
+      "zipf": 1.24
+    },
+    {
+      "background_rate": 2.6312995378833283e-06,
+      "centrality_rank": 641,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "poitier",
+      "unit_id": "Q5212563",
+      "unit_type": "person",
+      "zipf": 2.32
+    },
+    {
+      "background_rate": 2.9592495840135384e-06,
+      "centrality_rank": 653,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "rabe",
+      "unit_id": "Q65965555",
+      "unit_type": "person",
+      "zipf": 2.38
+    },
+    {
+      "background_rate": 1.006065685875346e-05,
+      "centrality_rank": 654,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "sakamoto",
+      "unit_id": "Q65965571",
+      "unit_type": "person",
+      "zipf": 2.48
+    },
+    {
+      "background_rate": 1.5055016740901507e-06,
+      "centrality_rank": 656,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "toker",
+      "unit_id": "Q66124464",
+      "unit_type": "person",
+      "zipf": 1.72
+    },
+    {
+      "background_rate": 4.041119260355988e-06,
+      "centrality_rank": 686,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "schaeffer",
+      "unit_id": "Q24073711",
+      "unit_type": "person",
+      "zipf": 2.62
+    },
+    {
+      "background_rate": 3.2131077449791874e-06,
+      "centrality_rank": 720,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kiernan",
+      "unit_id": "Q16204431",
+      "unit_type": "person",
+      "zipf": 2.45
+    },
+    {
+      "background_rate": 1.4931170170875865e-06,
+      "centrality_rank": 782,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "cowdery",
+      "unit_id": "Q29036493",
+      "unit_type": "person",
+      "zipf": 1.94
+    },
+    {
+      "background_rate": 2.146614120299339e-06,
+      "centrality_rank": 834,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "leclair",
+      "unit_id": "Q65966389",
+      "unit_type": "person",
+      "zipf": 2.2
+    },
+    {
+      "background_rate": 1.8013803612558957e-06,
+      "centrality_rank": 836,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "poynton",
+      "unit_id": "Q66026629",
+      "unit_type": "person",
+      "zipf": 2.1
+    },
+    {
+      "background_rate": 1.821133840340517e-05,
+      "centrality_rank": 7,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "magneto",
+      "unit_id": "Q840291",
+      "unit_type": "character",
+      "zipf": 3.04
+    },
+    {
+      "background_rate": 6.993060591938256e-05,
+      "centrality_rank": 10,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "cyclops",
+      "unit_id": "Q857921",
+      "unit_type": "character",
+      "zipf": 3.11
+    },
+    {
+      "background_rate": 6.02432960665263e-05,
+      "centrality_rank": 12,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "spiderman",
+      "unit_id": "Q79037",
+      "unit_type": "character",
+      "zipf": 3.2
+    },
+    {
+      "background_rate": 5.889696777089691e-06,
+      "centrality_rank": 13,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "mystique",
+      "unit_id": "Q737236",
+      "unit_type": "character",
+      "zipf": 3.0
+    },
+    {
+      "background_rate": 1.919768199556913e-05,
+      "centrality_rank": 15,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "franchise_cast"
+      ],
+      "term": "bucky",
+      "unit_id": "Q28006858",
+      "unit_type": "character",
+      "zipf": 3.12
+    },
+    {
+      "background_rate": 6.131851689902215e-06,
+      "centrality_rank": 16,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "franchise_cast"
+      ],
+      "term": "shuri",
+      "unit_id": "Q7505397",
+      "unit_type": "character",
+      "zipf": 2.17
+    },
+    {
+      "background_rate": 3.4698078259087645e-05,
+      "centrality_rank": 17,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "loki",
+      "unit_id": "Q1147326",
+      "unit_type": "character",
+      "zipf": 3.27
+    },
+    {
+      "background_rate": 1.4930709646705774e-06,
+      "centrality_rank": 18,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "belova",
+      "unit_id": "Q4009216",
+      "unit_type": "character",
+      "zipf": 1.07
+    },
+    {
+      "background_rate": 4.421308146446867e-05,
+      "centrality_rank": 19,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "gambit",
+      "unit_id": "Q2639150",
+      "unit_type": "character",
+      "zipf": 3.1
+    },
+    {
+      "background_rate": 3.420886301642797e-05,
+      "centrality_rank": 24,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind"
+      ],
+      "term": "deadpool",
+      "unit_id": "Q1631090",
+      "unit_type": "character",
+      "zipf": 3.24
+    },
+    {
+      "background_rate": 7.563631903769001e-06,
+      "centrality_rank": 25,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "xavier",
+      "unit_id": "Q838076",
+      "unit_type": "character",
+      "zipf": 3.49
+    },
+    {
+      "background_rate": 1.846878993939944e-05,
+      "centrality_rank": 26,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "nightcrawler",
+      "unit_id": "Q5342183",
+      "unit_type": "character",
+      "zipf": 2.55
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 28,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "maximoff",
+      "unit_id": "Q929285",
+      "unit_type": "character",
+      "zipf": 1.8
+    },
+    {
+      "background_rate": 3.699887026839212e-05,
+      "centrality_rank": 29,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official"
+      ],
+      "term": "punisher",
+      "unit_id": "Q729150",
+      "unit_type": "character",
+      "zipf": 2.87
+    },
+    {
+      "background_rate": 1.8456807729807072e-05,
+      "centrality_rank": 30,
+      "common_word": false,
+      "selected_by": [
+        "centrality:official",
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "ultron",
+      "unit_id": "Q2474195",
+      "unit_type": "character",
+      "zipf": 3.06
+    },
+    {
+      "background_rate": 3.1367709179014334e-05,
+      "centrality_rank": 35,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "thunderbolt",
+      "unit_id": "Q24027376",
+      "unit_type": "character",
+      "zipf": 3.09
+    },
+    {
+      "background_rate": 9.24628445936057e-05,
+      "centrality_rank": 82,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "thanos",
+      "unit_id": "Q2276627",
+      "unit_type": "character",
+      "zipf": 2.9
+    },
+    {
+      "background_rate": 1.7669090331269072e-05,
+      "centrality_rank": 88,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "kingpin",
+      "unit_id": "Q327553",
+      "unit_type": "character",
+      "zipf": 3.0
+    },
+    {
+      "background_rate": 1.9306915756174095e-05,
+      "centrality_rank": 94,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "hawkeye",
+      "unit_id": "Q19095",
+      "unit_type": "character",
+      "zipf": 3.13
+    },
+    {
+      "background_rate": 9.639077149506466e-06,
+      "centrality_rank": 96,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "gamora",
+      "unit_id": "Q2721152",
+      "unit_type": "character",
+      "zipf": 2.45
+    },
+    {
+      "background_rate": 5.801529436349346e-06,
+      "centrality_rank": 97,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "groot",
+      "unit_id": "Q3116935",
+      "unit_type": "character",
+      "zipf": 2.98
+    },
+    {
+      "background_rate": 5.403948970018796e-06,
+      "centrality_rank": 98,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "alucard",
+      "unit_id": "Q3266236",
+      "unit_type": "character",
+      "zipf": 2.1
+    },
+    {
+      "background_rate": 0.00010378414864501146,
+      "centrality_rank": 99,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "homie",
+      "unit_id": "Q7810",
+      "unit_type": "character",
+      "zipf": 3.26
+    },
+    {
+      "background_rate": 4.9294196878725236e-05,
+      "centrality_rank": 100,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "surfer",
+      "unit_id": "Q95153",
+      "unit_type": "character",
+      "zipf": 3.3
+    },
+    {
+      "background_rate": 2.7180500762786184e-06,
+      "centrality_rank": 103,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind"
+      ],
+      "term": "galactus",
+      "unit_id": "Q1429836",
+      "unit_type": "character",
+      "zipf": 2.34
+    },
+    {
+      "background_rate": 2.17432013554328e-05,
+      "centrality_rank": 104,
+      "common_word": false,
+      "selected_by": [
+        "centrality:blind",
+        "franchise_cast"
+      ],
+      "term": "jarvis",
+      "unit_id": "Q544290",
+      "unit_type": "character",
+      "zipf": 3.37
+    },
+    {
+      "background_rate": 2.0420358416309453e-05,
+      "centrality_rank": 106,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "nebula",
+      "unit_id": "Q2721134",
+      "unit_type": "character",
+      "zipf": 3.23
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 107,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "warbird",
+      "unit_id": "Q726756",
+      "unit_type": "character",
+      "zipf": 1.88
+    },
+    {
+      "background_rate": 5.301255735509325e-06,
+      "centrality_rank": 114,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "heimdall",
+      "unit_id": "Q1139706",
+      "unit_type": "character",
+      "zipf": 2.09
+    },
+    {
+      "background_rate": 6.993060591938256e-05,
+      "centrality_rank": 118,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "mantis",
+      "unit_id": "Q2009899",
+      "unit_type": "character",
+      "zipf": 3.11
+    },
+    {
+      "background_rate": 2.383888096728459e-06,
+      "centrality_rank": 120,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "romanoff",
+      "unit_id": "Q23895063",
+      "unit_type": "character",
+      "zipf": 2.26
+    },
+    {
+      "background_rate": 3.366413393722741e-05,
+      "centrality_rank": 135,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "coulson",
+      "unit_id": "Q1369292",
+      "unit_type": "character",
+      "zipf": 3.21
+    },
+    {
+      "background_rate": 4.3065884702883166e-05,
+      "centrality_rank": 149,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "valkyrie",
+      "unit_id": "Q2128793",
+      "unit_type": "character",
+      "zipf": 3.06
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 157,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "starlord",
+      "unit_id": "Q24050065",
+      "unit_type": "character",
+      "zipf": 1.64
+    },
+    {
+      "background_rate": 4.653226302459732e-06,
+      "centrality_rank": 158,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "drax",
+      "unit_id": "Q24050079",
+      "unit_type": "character",
+      "zipf": 2.74
+    },
+    {
+      "background_rate": 1.4930286958668156e-06,
+      "centrality_rank": 168,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "frigga",
+      "unit_id": "Q3087835",
+      "unit_type": "character",
+      "zipf": 1.72
+    },
+    {
+      "background_rate": 2.5868962581975043e-06,
+      "centrality_rank": 171,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "hobgoblin",
+      "unit_id": "Q3337686",
+      "unit_type": "character",
+      "zipf": 2.31
+    },
+    {
+      "background_rate": 1.4930958802771797e-06,
+      "centrality_rank": 173,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "selvig",
+      "unit_id": "Q4135325",
+      "unit_type": "character",
+      "zipf": 1.58
+    },
+    {
+      "background_rate": 1.493049618057005e-06,
+      "centrality_rank": 176,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "eitri",
+      "unit_id": "Q52315124",
+      "unit_type": "character",
+      "zipf": 1.07
+    },
+    {
+      "background_rate": 2.115706233574193e-06,
+      "centrality_rank": 177,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "okoye",
+      "unit_id": "Q53417307",
+      "unit_type": "character",
+      "zipf": 2.19
+    },
+    {
+      "background_rate": 2.146641802096594e-06,
+      "centrality_rank": 183,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "sitwell",
+      "unit_id": "Q6164049",
+      "unit_type": "character",
+      "zipf": 2.2
+    },
+    {
+      "background_rate": 1.5808217357093608e-06,
+      "centrality_rank": 212,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "rhodey",
+      "unit_id": "Q23895040",
+      "unit_type": "character",
+      "zipf": 2.03
+    },
+    {
+      "background_rate": 5.102542026581382e-05,
+      "centrality_rank": 214,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "wasp",
+      "unit_id": "Q24050133",
+      "unit_type": "character",
+      "zipf": 3.35
+    },
+    {
+      "background_rate": 1.493186074447244e-06,
+      "centrality_rank": 222,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "ramonda",
+      "unit_id": "Q27902081",
+      "unit_type": "character",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 223,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "kraglin",
+      "unit_id": "Q29842885",
+      "unit_type": "character",
+      "zipf": 1.2
+    },
+    {
+      "background_rate": 9.785497912707425e-06,
+      "centrality_rank": 225,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "korg",
+      "unit_id": "Q3198935",
+      "unit_type": "character",
+      "zipf": 2.46
+    },
+    {
+      "background_rate": 1.4930168135872389e-06,
+      "centrality_rank": 234,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "luchkov",
+      "unit_id": "Q66133315",
+      "unit_type": "character",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 4.192558661541755e-06,
+      "centrality_rank": 235,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "boynton",
+      "unit_id": "Q66133318",
+      "unit_type": "character",
+      "zipf": 2.65
+    },
+    {
+      "background_rate": 1.8694982596457612e-06,
+      "centrality_rank": 236,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "lynde",
+      "unit_id": "Q66133320",
+      "unit_type": "character",
+      "zipf": 2.12
+    },
+    {
+      "background_rate": 5.417705269308432e-05,
+      "centrality_rank": 237,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "cho",
+      "unit_id": "Q66190910",
+      "unit_type": "character",
+      "zipf": 3.49
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 239,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "zrinka",
+      "unit_id": "Q66195568",
+      "unit_type": "character",
+      "zipf": 1.02
+    },
+    {
+      "background_rate": 1.4937638443144268e-06,
+      "centrality_rank": 240,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "costel",
+      "unit_id": "Q66195604",
+      "unit_type": "character",
+      "zipf": 1.65
+    },
+    {
+      "background_rate": 1.4930096665322243e-06,
+      "centrality_rank": 273,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "hulkbuster",
+      "unit_id": "Q139559722",
+      "unit_type": "character",
+      "zipf": 1.62
+    },
+    {
+      "background_rate": 2.6943571995771324e-05,
+      "centrality_rank": 346,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "avril",
+      "unit_id": "Q66133287",
+      "unit_type": "character",
+      "zipf": 2.89
+    },
+    {
+      "background_rate": 1.9020262259939607e-06,
+      "centrality_rank": 347,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "mckeever",
+      "unit_id": "Q66133301",
+      "unit_type": "character",
+      "zipf": 2.13
+    },
+    {
+      "background_rate": 7.481407523840287e-06,
+      "centrality_rank": 377,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "pym",
+      "unit_id": "Q24265423",
+      "unit_type": "character",
+      "zipf": 2.72
+    },
+    {
+      "background_rate": 5.8007288544808395e-06,
+      "centrality_rank": 389,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "hawley",
+      "unit_id": "Q56231221",
+      "unit_type": "character",
+      "zipf": 2.98
+    },
+    {
+      "background_rate": 1.2280702226069344e-05,
+      "centrality_rank": 421,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "keener",
+      "unit_id": "Q25936379",
+      "unit_type": "character",
+      "zipf": 2.63
+    },
+    {
+      "background_rate": 2.5734183231189944e-05,
+      "centrality_rank": 422,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "ayo",
+      "unit_id": "Q26758863",
+      "unit_type": "character",
+      "zipf": 2.43
+    },
+    {
+      "background_rate": 6.523224642917627e-05,
+      "centrality_rank": 454,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "rollins",
+      "unit_id": "Q66190289",
+      "unit_type": "character",
+      "zipf": 3.37
+    },
+    {
+      "background_rate": 1.4931614099791968e-06,
+      "centrality_rank": 484,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "leviathans",
+      "unit_id": "Q116478695",
+      "unit_type": "character",
+      "zipf": 1.96
+    },
+    {
+      "background_rate": 2.5868962581975043e-06,
+      "centrality_rank": 508,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "crossbones",
+      "unit_id": "Q24040742",
+      "unit_type": "character",
+      "zipf": 2.31
+    },
+    {
+      "background_rate": 1.4930324656370572e-06,
+      "centrality_rank": 511,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "stonekeeper",
+      "unit_id": "Q24200251",
+      "unit_type": "character",
+      "zipf": 0.0
+    },
+    {
+      "background_rate": 1.493725983756618e-06,
+      "centrality_rank": 517,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "klaue",
+      "unit_id": "Q27092482",
+      "unit_type": "character",
+      "zipf": 1.17
+    },
+    {
+      "background_rate": 1.4930253025666265e-06,
+      "centrality_rank": 543,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "akihiko",
+      "unit_id": "Q66191257",
+      "unit_type": "character",
+      "zipf": 1.88
+    },
+    {
+      "background_rate": 3.4485106691930453e-06,
+      "centrality_rank": 602,
+      "common_word": false,
+      "selected_by": [
+        "franchise_cast"
+      ],
+      "term": "malick",
+      "unit_id": "Q66198533",
+      "unit_type": "character",
+      "zipf": 2.5
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "block_size": 25,
+  "chunk_size": 25,
+  "config_digest": "def6f227a8b3ae76",
+  "event_id": "avengers_doomsday",
+  "kind": "import",
+  "limits": {
+    "last_reviewed": "2026-12-10",
+    "max_keyword_length_chars": {
+      "assumed_value": 140,
+      "conservative_value": 70,
+      "evidence_level": "reported",
+      "rule_id": "max_keyword_length_chars"
+    },
+    "max_muted_words": {
+      "assumed_value": 200,
+      "conservative_value": 100,
+      "evidence_level": "reported",
+      "rule_id": "max_muted_words"
+    },
+    "note": "The entry-count and entry-length limits are user reports and readings of unofficial material, not documented facts. The platform does not publish them and they may change. Entry length is counted here in Unicode code points; how the platform counts is unknown.",
+    "source": "configs/x_matching.yaml",
+    "tested_against_live_service": false
+  },
+  "lists": [
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_25_chunks/chunk_01_of_01.txt"
+      ],
+      "complete_tiers": [],
+      "count": 25,
+      "html": "list_25.html",
+      "json": "list_25.json",
+      "keywords_per_tier": {
+        "1_essential": 25
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "assumed",
+      "list": "list_25",
+      "partial_tiers": [
+        "1_essential"
+      ],
+      "tier_summary": "contains 25 of the 84 keywords of tier 1_essential"
+    },
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_50_chunks/chunk_01_of_02.txt",
+        "list_50_chunks/chunk_02_of_02.txt"
+      ],
+      "complete_tiers": [],
+      "count": 50,
+      "html": "list_50.html",
+      "json": "list_50.json",
+      "keywords_per_tier": {
+        "1_essential": 50
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "assumed",
+      "list": "list_50",
+      "partial_tiers": [
+        "1_essential"
+      ],
+      "tier_summary": "contains 50 of the 84 keywords of tier 1_essential"
+    },
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_100_chunks/chunk_01_of_04.txt",
+        "list_100_chunks/chunk_02_of_04.txt",
+        "list_100_chunks/chunk_03_of_04.txt",
+        "list_100_chunks/chunk_04_of_04.txt"
+      ],
+      "complete_tiers": [
+        "1_essential"
+      ],
+      "count": 100,
+      "html": "list_100.html",
+      "json": "list_100.json",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 16
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "assumed",
+      "list": "list_100",
+      "partial_tiers": [
+        "2_strong"
+      ],
+      "tier_summary": "contains all of tier 1_essential; 16 of the 160 keywords of tier 2_strong"
+    },
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_150_chunks/chunk_01_of_06.txt",
+        "list_150_chunks/chunk_02_of_06.txt",
+        "list_150_chunks/chunk_03_of_06.txt",
+        "list_150_chunks/chunk_04_of_06.txt",
+        "list_150_chunks/chunk_05_of_06.txt",
+        "list_150_chunks/chunk_06_of_06.txt"
+      ],
+      "complete_tiers": [
+        "1_essential"
+      ],
+      "count": 150,
+      "html": "list_150.html",
+      "json": "list_150.json",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 66
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "assumed",
+      "list": "list_150",
+      "partial_tiers": [
+        "2_strong"
+      ],
+      "tier_summary": "contains all of tier 1_essential; 66 of the 160 keywords of tier 2_strong"
+    },
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_200_chunks/chunk_01_of_08.txt",
+        "list_200_chunks/chunk_02_of_08.txt",
+        "list_200_chunks/chunk_03_of_08.txt",
+        "list_200_chunks/chunk_04_of_08.txt",
+        "list_200_chunks/chunk_05_of_08.txt",
+        "list_200_chunks/chunk_06_of_08.txt",
+        "list_200_chunks/chunk_07_of_08.txt",
+        "list_200_chunks/chunk_08_of_08.txt"
+      ],
+      "complete_tiers": [
+        "1_essential"
+      ],
+      "count": 200,
+      "html": "list_200.html",
+      "json": "list_200.json",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 116
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "assumed",
+      "list": "list_200",
+      "partial_tiers": [
+        "2_strong"
+      ],
+      "tier_summary": "contains all of tier 1_essential; 116 of the 160 keywords of tier 2_strong"
+    },
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_25_chunks/chunk_01_of_01.txt"
+      ],
+      "complete_tiers": [],
+      "count": 25,
+      "html": "list_25.html",
+      "json": "list_25.json",
+      "keywords_per_tier": {
+        "1_essential": 25
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "conservative",
+      "list": "list_25",
+      "partial_tiers": [
+        "1_essential"
+      ],
+      "tier_summary": "contains 25 of the 84 keywords of tier 1_essential"
+    },
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_50_chunks/chunk_01_of_02.txt",
+        "list_50_chunks/chunk_02_of_02.txt"
+      ],
+      "complete_tiers": [],
+      "count": 50,
+      "html": "list_50.html",
+      "json": "list_50.json",
+      "keywords_per_tier": {
+        "1_essential": 50
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "conservative",
+      "list": "list_50",
+      "partial_tiers": [
+        "1_essential"
+      ],
+      "tier_summary": "contains 50 of the 84 keywords of tier 1_essential"
+    },
+    {
+      "chunk_size": 25,
+      "chunks": [
+        "list_100_chunks/chunk_01_of_04.txt",
+        "list_100_chunks/chunk_02_of_04.txt",
+        "list_100_chunks/chunk_03_of_04.txt",
+        "list_100_chunks/chunk_04_of_04.txt"
+      ],
+      "complete_tiers": [
+        "1_essential"
+      ],
+      "count": 100,
+      "html": "list_100.html",
+      "json": "list_100.json",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 16
+      },
+      "keywords_without_tier": 0,
+      "limit_profile": "conservative",
+      "list": "list_100",
+      "partial_tiers": [
+        "2_strong"
+      ],
+      "tier_summary": "contains all of tier 1_essential; 16 of the 160 keywords of tier 2_strong"
+    }
+  ],
+  "profile": "official"
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fixture: Bluesky feed</title><link rel="stylesheet" href="_style.css"></head>
+<body><main><header class="fx">Following</header>
+<div data-testid="followingFeedPage-feed-flatlist">
+<div class="post" data-testid="feedItem-by-rosa.bsky.social" data-expect="hide">
+ <div><span class="name">Rosa</span></div>
+ <div data-testid="postText" dir="auto">Sourdough starter is alive. Day six. Also lentil curry for dinner.</div>
+</div>
+<div class="post" data-testid="feedItem-by-ben.bsky.social" data-expect="show">
+ <div><span class="name">Ben</span></div>
+ <div data-testid="postText" dir="auto">Rain on the window, tea in hand, nowhere to be.</div>
+</div>
+<div class="post" data-testid="feedItem-by-kai.bsky.social" data-expect="hide">
+ <div><span class="name">Kai</span></div>
+ <div data-testid="postText" dir="auto">First time watching IRON MAN. Why did nobody tell me about the cave scene</div>
+</div>
+<div class="post" data-testid="postThreadItem-by-ana.bsky.social" data-expect="show">
+ <div><span class="name">lentil fan account</span></div>
+ <div data-testid="postText" dir="auto">The garden tomatoes are finally ripe.</div>
+</div>
+</div>
+</main></body></html>

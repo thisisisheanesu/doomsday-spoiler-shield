@@ -1,0 +1,8 @@
+# Minimal Supabase CLI config so `supabase functions deploy spoiler-check` works from tools/edge.
+# Not linked to any project: pass --project-ref when deploying (see ../README.md).
+project_id = "spoiler-shield"
+
+[functions.spoiler-check]
+# true: callers must send the project's anon key (Authorization: Bearer <anon key>).
+# Set to false (or deploy with --no-verify-jwt) for a fully public endpoint.
+verify_jwt = true

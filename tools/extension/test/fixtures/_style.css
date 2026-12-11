@@ -1,0 +1,8 @@
+/* Neutral timeline styling for the fixture pages (not any site's real CSS). */
+body{margin:0;background:#15181c;color:#e7e9ea;font:15px/1.4 system-ui,sans-serif}
+main{max-width:600px;margin:0 auto;border-left:1px solid #2f3336;border-right:1px solid #2f3336;min-height:100vh}
+header.fx{padding:14px 16px;border-bottom:1px solid #2f3336;font-weight:700;font-size:19px}
+.post,article,shreddit-post,shreddit-comment,.thing,ytd-rich-item-renderer,ytd-comment-view-model,.status,[data-e2e]{display:block;padding:12px 16px;border-bottom:1px solid #2f3336}
+.name{font-weight:700}.handle{color:#71767b;margin-left:6px}
+p{margin:6px 0}
+img{display:block;width:120px;height:60px;background:#333;margin-top:6px}

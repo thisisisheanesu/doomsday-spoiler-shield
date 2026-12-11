@@ -1,0 +1,88 @@
+{
+  "block_size": 25,
+  "budget": {
+    "budget_note": "the budget counts robust keywords, as the account lists do; the tier sizes count all keywords",
+    "budget_reached_at_cumulative_size": 4808,
+    "budget_reached_in_tier": "3_extended",
+    "canonical_position_of_last_budget_keyword": 218,
+    "cumulative_tier_sizes": {
+      "1_essential": 6,
+      "2_strong": 98,
+      "3_extended": 4808,
+      "4_nuclear": 7904,
+      "5_multiversal": 412561
+    },
+    "reported_budget": 200,
+    "tier_of_last_budget_keyword": "3_extended"
+  },
+  "config_digest": "def6f227a8b3ae76",
+  "event_id": "avengers_doomsday",
+  "keywords_with_unknown_tier": 0,
+  "keywords_without_tier": 0,
+  "kind": "tiers",
+  "lists": [
+    {
+      "available": 6,
+      "file": "tier_1_essential.txt",
+      "is_canonical_prefix": true,
+      "keywords_in_this_tier_only": 6,
+      "requested": null,
+      "tier": "1_essential",
+      "truncated": false,
+      "written": 6
+    },
+    {
+      "available": 98,
+      "file": "tier_2_strong.txt",
+      "is_canonical_prefix": true,
+      "keywords_in_this_tier_only": 92,
+      "requested": null,
+      "tier": "2_strong",
+      "truncated": false,
+      "written": 98
+    },
+    {
+      "available": 4808,
+      "file": "tier_3_extended.txt",
+      "is_canonical_prefix": true,
+      "keywords_in_this_tier_only": 4710,
+      "requested": null,
+      "tier": "3_extended",
+      "truncated": false,
+      "written": 4808
+    },
+    {
+      "available": 7904,
+      "file": "tier_4_nuclear.txt",
+      "is_canonical_prefix": true,
+      "keywords_in_this_tier_only": 3096,
+      "requested": null,
+      "tier": "4_nuclear",
+      "truncated": false,
+      "written": 7904
+    },
+    {
+      "available": 412561,
+      "file": "tier_5_multiversal.txt",
+      "is_canonical_prefix": true,
+      "keywords_in_this_tier_only": 404657,
+      "requested": null,
+      "tier": "5_multiversal",
+      "truncated": false,
+      "written": 412561
+    }
+  ],
+  "order": "blocked_shuffle",
+  "preset": "minimal_collateral",
+  "profile": "blind",
+  "rows_dropped_duplicate_identity": 0,
+  "rows_dropped_invalid_keyword": 0,
+  "rows_in_ranked_table": 412561,
+  "seed": 20261218,
+  "seed_labels": [
+    "<event_id>",
+    "<profile>",
+    "<preset>",
+    "<block index>"
+  ]
+}

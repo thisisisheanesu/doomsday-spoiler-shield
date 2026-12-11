@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="google" content="notranslate">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Entry helper: avengers_doomsday / blind / list_25 (assumed limits)</title>
+<style>
+:root { color-scheme: light dark; --bg: #f6f7f9; --fg: #14171a; --card: #ffffff; --line: #d5dae0; --accent: #1558d6; --accent-fg: #ffffff; --muted: #5b6672; --good: #0b6b3a; --bad: #a12020; }
+@media (prefers-color-scheme: dark) { :root { --bg: #101317; --fg: #e8ebee; --card: #1a1f25; --line: #303841; --accent: #7fb0ff; --accent-fg: #0b1220; --muted: #9aa5b1; --good: #6fd39b; --bad: #ff8f8f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 34rem; margin: 0 auto; padding: 1rem 1rem 3rem; }
+h1 { font-size: 1.3rem; margin: 0.4rem 0 0.2rem; }
+.sub { color: var(--muted); margin: 0 0 1rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
+.track { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+#bar { height: 100%; width: 0; background: var(--accent); }
+.big { font-size: 1.5rem; font-weight: 650; margin: 0.7rem 0 0.2rem; }
+#block, #current { margin: 0.2rem 0; color: var(--muted); }
+#current { min-height: 1.5em; overflow-wrap: anywhere; }
+#current.shown { color: var(--fg); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+#status { min-height: 1.5em; margin: 0.6rem 0 0; }
+#status.good { color: var(--good); }
+#status.bad { color: var(--bad); }
+button { font: inherit; width: 100%; min-height: 3.2rem; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--fg); padding: 0.6rem 1rem; }
+button.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); font-weight: 650; min-height: 4.2rem; font-size: 1.15rem; }
+button.quiet { color: var(--muted); min-height: 2.8rem; }
+button:disabled { opacity: 0.45; }
+.row { display: flex; gap: 0.6rem; margin: 0.6rem 0; }
+.toggle { display: flex; gap: 0.6rem; align-items: center; margin: 1rem 0; }
+.toggle input { width: 1.4rem; height: 1.4rem; }
+details { margin: 1rem 0; }
+summary { min-height: 2.4rem; }
+.note { color: var(--muted); font-size: 0.92rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Muted-word entry helper</h1>
+<p class="sub" id="list-name"></p>
+<section class="card">
+<div class="track"><div id="bar"></div></div>
+<p class="big" id="count"></p>
+<p id="block"></p>
+<p id="current"></p>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<button type="button" class="primary" id="next">Copy next keyword</button>
+<div class="row">
+<button type="button" id="again">Copy it again</button>
+<button type="button" id="back">Go back one</button>
+</div>
+<label class="toggle"><input type="checkbox" id="reveal" autocomplete="off"> <span>Show keyword text on screen (spoiler risk)</span></label>
+<details>
+<summary>How to use this page</summary>
+<ol>
+<li>Open the muted words settings of your account yourself, in the app or on the site.</li>
+<li>Tap <b>Copy next keyword</b> here. The keyword goes to the clipboard and is not shown.</li>
+<li>Paste it into the muted words form there and save it. The platform takes one entry per save.</li>
+<li>Come back and repeat. Go at a human pace and stop if the platform reports an error.</li>
+</ol>
+<p class="note">A block is a group of keywords of equal standing. When a block is complete, everything entered so far is exactly the top of the ranked list, so the end of a block is a good place to stop.</p>
+<p class="note">This page works offline. It loads nothing, sends nothing and never touches the platform for you: every paste and every save is yours. Progress is remembered in this browser only.</p>
+</details>
+<p class="note" id="limits"></p>
+<p class="note" id="storage-note"></p>
+<div class="row">
+<button type="button" class="quiet" id="clear">Clear clipboard</button>
+<button type="button" class="quiet" id="reset">Start over</button>
+</div>
+</main>
+<script type="application/json" id="dss-meta">{"block_size":25,"count":25,"limits_text":"This list has 25 entries. It was sized for the assumed reading of two limits: 200 entries per account (evidence level: reported) and 140 characters per entry (evidence level: reported). Both are user reports, not documented facts. The platform does not publish them and they may change.","list_id":"98591021936f5942","subtitle":"avengers_doomsday / blind / list_25 (assumed limits); contains 25 of the 27 keywords of tier 1_essential"}</script>
+<script type="application/json" id="dss-list">["doomsday","box office","#marvelsavengers5","vol","spider man","marvel","x men","theater","avengers","iron man","cameo","credits","hulk","david","post credit","robert","aau","credit scene","michael","#marvelsavengersdoomsday","multiverse","imax","christopher","gotg","thor"]</script>
+<script>
+(function () {
+  'use strict';
+  var meta = JSON.parse(document.getElementById('dss-meta').textContent);
+  var list = JSON.parse(document.getElementById('dss-list').textContent);
+  var total = list.length;
+  var blockSize = Math.max(1, Number(meta.block_size) || 1);
+  var storeKey = 'dss-entry-helper:' + meta.list_id;
+  var state = { pos: 0, reveal: false, storage: true, message: '', tone: '' };
+
+  function el(id) { return document.getElementById(id); }
+
+  function load() {
+    try {
+      var raw = window.localStorage.getItem(storeKey);
+      if (raw !== null) {
+        var saved = null;
+        try { saved = JSON.parse(raw); } catch (parseError) { saved = null; }
+        var n = saved && typeof saved === 'object' ? Number(saved.pos) : NaN;
+        if (Number.isInteger(n) && n >= 0 && n <= total) { state.pos = n; }
+      }
+    } catch (err) { state.storage = false; }
+  }
+
+  function save() {
+    try { window.localStorage.setItem(storeKey, JSON.stringify({ pos: state.pos, total: total })); }
+    catch (err) { state.storage = false; }
+  }
+
+  function fallbackCopy(text) {
+    var area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.setAttribute('aria-hidden', 'true');
+    area.style.position = 'fixed';
+    area.style.left = '-9999px';
+    area.style.top = '0';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    var ok = false;
+    try {
+      area.select();
+      area.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+    } catch (err) { ok = false; }
+    document.body.removeChild(area);
+    return ok;
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).then(
+        function () { return true; },
+        function () { return fallbackCopy(text); }
+      );
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+
+  function say(message, tone) { state.message = message; state.tone = tone || ''; }
+
+  function blockText() {
+    if (total === 0) { return 'This list is empty.'; }
+    var blocks = Math.ceil(total / blockSize);
+    if (state.pos === 0) { return 'Block 1 of ' + blocks + '. Nothing copied yet.'; }
+    var index = state.pos - 1;
+    var block = Math.floor(index / blockSize);
+    var inBlock = index % blockSize + 1;
+    var length = Math.min(blockSize, total - block * blockSize);
+    var text = 'Block ' + (block + 1) + ' of ' + blocks + ': keyword ' + inBlock + ' of ' + length + '.';
+    if (inBlock === length) { text += ' Block complete: a good place to stop.'; }
+    return text;
+  }
+
+  function render() {
+    el('count').textContent = state.pos + ' of ' + total + ' copied';
+    el('bar').style.width = (total === 0 ? 0 : Math.round(100 * state.pos / total)) + '%';
+    el('block').textContent = blockText();
+    var current = el('current');
+    if (state.pos === 0) {
+      current.textContent = '';
+      current.className = '';
+    } else if (state.reveal) {
+      current.textContent = list[state.pos - 1];
+      current.className = 'shown';
+    } else {
+      current.textContent = 'Keyword ' + state.pos + ' is hidden.';
+      current.className = '';
+    }
+    var status = el('status');
+    status.textContent = state.message;
+    status.className = state.tone;
+    var done = state.pos >= total;
+    el('next').disabled = done;
+    el('next').textContent = done ? 'All keywords copied' : 'Copy next keyword';
+    el('again').disabled = state.pos === 0;
+    el('back').disabled = state.pos === 0;
+    el('storage-note').textContent = state.storage ? '' :
+      'This browser does not let the page save progress. Keep this tab open, or note the number above.';
+  }
+
+  var copyFailed = 'Copy did not work in this browser. Turn on "Show keyword text" and copy it by hand.';
+
+  el('next').addEventListener('click', function () {
+    if (state.pos >= total) { return; }
+    copyText(list[state.pos]).then(function (ok) {
+      if (ok) {
+        state.pos += 1;
+        save();
+        say('Copied. Paste it into the muted words form and save it there.', 'good');
+      } else {
+        say(copyFailed, 'bad');
+      }
+      render();
+    });
+  });
+
+  el('again').addEventListener('click', function () {
+    if (state.pos === 0) { return; }
+    copyText(list[state.pos - 1]).then(function (ok) {
+      say(ok ? 'Copied the same keyword again.' : copyFailed, ok ? 'good' : 'bad');
+      render();
+    });
+  });
+
+  el('back').addEventListener('click', function () {
+    if (state.pos === 0) { return; }
+    state.pos -= 1;
+    save();
+    say('Went back one. The next tap copies that keyword again.', '');
+    render();
+  });
+
+  el('clear').addEventListener('click', function () {
+    copyText(' ').then(function (ok) {
+      say(ok ? 'Clipboard cleared.' : 'The clipboard could not be cleared from here.', ok ? 'good' : 'bad');
+      render();
+    });
+  });
+
+  el('reset').addEventListener('click', function () {
+    if (!window.confirm('Start over from the first keyword?')) { return; }
+    state.pos = 0;
+    save();
+    say('Progress reset.', '');
+    render();
+  });
+
+  el('reveal').addEventListener('change', function (event) {
+    var box = event.target;
+    if (box.checked && !window.confirm('Show keyword text on screen? Leave this off if you are avoiding spoilers.')) {
+      box.checked = false;
+    }
+    state.reveal = box.checked;
+    render();
+  });
+
+  el('reveal').checked = false;
+  el('list-name').textContent = meta.subtitle || '';
+  el('limits').textContent = meta.limits_text || '';
+  load();
+  render();
+}());
+</script>
+</body>
+</html>

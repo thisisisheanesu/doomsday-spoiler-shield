@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fixture: Reddit (shreddit)</title><link rel="stylesheet" href="_style.css"></head>
+<body><main><header class="fx">r/Cooking</header>
+<shreddit-feed>
+<shreddit-post post-title="Best lentil recipes for a cold week?" data-expect="hide">
+ <a slot="title" href="#">Best lentil recipes for a cold week?</a>
+ <div slot="text-body"><p>Looking for something warm and cheap.</p></div>
+</shreddit-post>
+<shreddit-post post-title="My balcony herb garden after one summer" data-expect="show">
+ <a slot="title" href="#">My balcony herb garden after one summer</a>
+ <div slot="text-body"><p>Basil did well, coriander bolted immediately.</p></div>
+</shreddit-post>
+<shreddit-post post-title="Weekly discussion thread" data-expect="hide">
+ <a slot="title" href="#">Weekly discussion thread</a>
+ <div slot="text-body"><p>Rewatching Iron Man while the bread proves.</p></div>
+</shreddit-post>
+</shreddit-feed>
+<shreddit-comment-tree>
+<shreddit-comment author="ana" data-expect="show">
+ <div slot="comment"><p>Try a slow cooker stew with barley.</p></div>
+ <shreddit-comment author="ben" data-expect="hide">
+  <div slot="comment"><p>Or a red lentil dal, it takes twenty minutes.</p></div>
+ </shreddit-comment>
+</shreddit-comment>
+</shreddit-comment-tree>
+</main></body></html>

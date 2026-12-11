@@ -1,0 +1,41 @@
+{
+ "run": "run_20261210b",
+ "mask_url": "clf/mask.json",
+ "runtime_js": "clf/ort.wasm.bundle.min.51bd716817.mjs",
+ "runtime_wasm": "clf/ort-wasm-simd-threaded.4b884c203b.wasm",
+ "runtime_bytes": 14848852,
+ "models": {
+  "lite": {
+   "label": "Lite",
+   "tag": "small5m_distil_smollm2_360m_masked",
+   "params": 5083906,
+   "model": "clf/lite-int8.db6f5c9f16.onnx",
+   "model_bytes": 5192053,
+   "tokeniser": {
+    "kind": "pieces",
+    "url": "clf/lite-pieces.1b36ad5832.json",
+    "bytes": 96934
+   },
+   "thresholds": {
+    "careful": 1.989603638648987,
+    "balanced": 0.3598569333553315
+   }
+  },
+  "standard": {
+   "label": "Standard",
+   "tag": "minilm_l6_masked",
+   "params": 22713986,
+   "model": "clf/standard-int8.2e686bd70c.onnx",
+   "model_bytes": 22881868,
+   "tokeniser": {
+    "kind": "wordpiece",
+    "url": "clf/standard-wordpiece.6749d120a1.json",
+    "bytes": 292557
+   },
+   "thresholds": {
+    "careful": 2.3567252159118657,
+    "balanced": 0.3378294408321381
+   }
+  }
+ }
+}

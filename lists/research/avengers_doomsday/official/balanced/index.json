@@ -1,0 +1,270 @@
+{
+  "block_size": 25,
+  "config_digest": "def6f227a8b3ae76",
+  "event_id": "avengers_doomsday",
+  "kind": "research",
+  "lists": [
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential"
+      ],
+      "file": "top_100.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 16
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "2_strong"
+      ],
+      "requested": 100,
+      "tier_summary": "contains all of tier 1_essential; 16 of the 160 keywords of tier 2_strong",
+      "truncated": false,
+      "written": 100
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential"
+      ],
+      "file": "top_200.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 116
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "2_strong"
+      ],
+      "requested": 200,
+      "tier_summary": "contains all of tier 1_essential; 116 of the 160 keywords of tier 2_strong",
+      "truncated": false,
+      "written": 200
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong"
+      ],
+      "file": "top_500.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 256
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "3_extended"
+      ],
+      "requested": 500,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong; 256 of the 597 keywords of tier 3_extended",
+      "truncated": false,
+      "written": 500
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended"
+      ],
+      "file": "top_1000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 159
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "4_nuclear"
+      ],
+      "requested": 1000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended; 159 of the 10880 keywords of tier 4_nuclear",
+      "truncated": false,
+      "written": 1000
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended"
+      ],
+      "file": "top_2000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 1159
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "4_nuclear"
+      ],
+      "requested": 2000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended; 1159 of the 10880 keywords of tier 4_nuclear",
+      "truncated": false,
+      "written": 2000
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended"
+      ],
+      "file": "top_3000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 2159
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "4_nuclear"
+      ],
+      "requested": 3000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended; 2159 of the 10880 keywords of tier 4_nuclear",
+      "truncated": false,
+      "written": 3000
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended"
+      ],
+      "file": "top_5000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 4159
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "4_nuclear"
+      ],
+      "requested": 5000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended; 4159 of the 10880 keywords of tier 4_nuclear",
+      "truncated": false,
+      "written": 5000
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended"
+      ],
+      "file": "top_10000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 9159
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "4_nuclear"
+      ],
+      "requested": 10000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended; 9159 of the 10880 keywords of tier 4_nuclear",
+      "truncated": false,
+      "written": 10000
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended",
+        "4_nuclear"
+      ],
+      "file": "top_25000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 10880,
+        "5_multiversal": 13279
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "5_multiversal"
+      ],
+      "requested": 25000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended, 4_nuclear; 13279 of the 363878 keywords of tier 5_multiversal",
+      "truncated": false,
+      "written": 25000
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended",
+        "4_nuclear"
+      ],
+      "file": "top_50000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 10880,
+        "5_multiversal": 38279
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "5_multiversal"
+      ],
+      "requested": 50000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended, 4_nuclear; 38279 of the 363878 keywords of tier 5_multiversal",
+      "truncated": false,
+      "written": 50000
+    },
+    {
+      "available": 375599,
+      "complete_tiers": [
+        "1_essential",
+        "2_strong",
+        "3_extended",
+        "4_nuclear"
+      ],
+      "file": "top_100000.txt",
+      "keywords_per_tier": {
+        "1_essential": 84,
+        "2_strong": 160,
+        "3_extended": 597,
+        "4_nuclear": 10880,
+        "5_multiversal": 88279
+      },
+      "keywords_without_tier": 0,
+      "partial_tiers": [
+        "5_multiversal"
+      ],
+      "requested": 100000,
+      "tier_summary": "contains all of tiers 1_essential, 2_strong, 3_extended, 4_nuclear; 88279 of the 363878 keywords of tier 5_multiversal",
+      "truncated": false,
+      "written": 100000
+    }
+  ],
+  "order": "blocked_shuffle",
+  "preset": "balanced",
+  "profile": "official",
+  "rows_dropped_duplicate_identity": 0,
+  "rows_dropped_invalid_keyword": 0,
+  "rows_in_ranked_table": 375599,
+  "seed": 20261218,
+  "seed_labels": [
+    "<event_id>",
+    "<profile>",
+    "<preset>",
+    "<block index>"
+  ]
+}

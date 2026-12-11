@@ -1,0 +1,5 @@
+# Local deno binary, benchmark copies, and the built function (it holds list content).
+.bin/
+.bench/
+supabase/functions/spoiler-check/
+supabase/.temp/

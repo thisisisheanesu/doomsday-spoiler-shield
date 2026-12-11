@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Spoiler Shield</title>
+<link rel="stylesheet" href="ui.css">
+<style>
+body{width:340px;padding:16px 16px 12px}
+.head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:0 0 14px}
+.head .kicker{letter-spacing:.16em;font-size:9.5px;white-space:nowrap}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5;margin:12px 0}
+.block{margin:0 0 12px}
+.tally{display:flex;align-items:baseline;gap:10px;padding:10px 12px;background:var(--brass);color:var(--brass-ink);
+ box-shadow:inset 0 1px 0 rgba(255,250,225,.6),inset 0 -1px 0 rgba(60,40,10,.45),0 3px 8px rgba(0,0,0,.55);text-shadow:0 1px 0 rgba(255,244,210,.55)}
+.tally .n{font:700 28px/1 var(--display)}
+.tally .l{font:700 11px/1.25 var(--display);letter-spacing:.14em;text-transform:uppercase}
+.tally.idle{background:#16211b;color:var(--ink3);text-shadow:none;box-shadow:inset 0 0 0 1px var(--line)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px}
+.row .h{color:var(--ink2)}
+.banner{border:1px solid rgba(201,162,74,.5);background:rgba(201,162,74,.08);padding:9px 11px;font-size:14px;color:var(--ink2);margin:0 0 12px}
+.banner[hidden]{display:none}
+.off .dim{opacity:.45;pointer-events:none}
+.links{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+#strength-note{min-height:0}
+</style>
+</head>
+<body>
+<div class="head">
+ <div>
+  <p class="kicker">Avengers: Doomsday &middot; 18 Dec 2026</p>
+  <h1>The Spoiler <em>Shield</em></h1>
+ </div>
+ <label class="switch" title="Turn the shield on or off"><input type="checkbox" id="enabled"><span class="track"></span><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Shield on</span></label>
+</div>
+
+<p class="banner" id="offer-off" hidden>The film has been out a while. Ready to put the shield away? <a href="#" id="turn-off">Turn it off</a></p>
+
+<div class="block" id="tally-wrap">
+ <div class="tally idle" id="tally"><span class="n" id="count">0</span><span class="l" id="count-label">Not watching this page</span></div>
+</div>
+
+<div class="dim">
+ <div class="block">
+  <h2 class="ptitle">Shield strength</h2>
+  <div class="seg" role="radiogroup" aria-label="Shield strength">
+   <label><input type="radio" name="strength" value="gentle"><span>Gentle<small>a light watch</small></span></label>
+   <label><input type="radio" name="strength" value="standard"><span>Standard<small>the standing guard</small></span></label>
+   <label><input type="radio" name="strength" value="relentless"><span>Relentless<small>by iron decree</small></span></label>
+  </div>
+  <p class="note" id="strength-note" hidden>Minimal strength is chosen in the options.</p>
+ </div>
+ <div class="block">
+  <h2 class="ptitle">List length</h2>
+  <div class="seg" role="radiogroup" aria-label="List length">
+   <label><input type="radio" name="size" value="200"><span>200<small>top words</small></span></label>
+   <label><input type="radio" name="size" value="1000"><span>1,000<small>the default</small></span></label>
+   <label><input type="radio" name="size" value="100000"><span>Everything<small>100,000</small></span></label>
+  </div>
+ </div>
+ <div class="rule"></div>
+ <div class="row"><span class="h" id="site-label">Pause on this site</span><label class="switch"><input type="checkbox" id="pause"><span class="track"></span></label></div>
+</div>
+
+<div class="links">
+ <a href="#" id="options">Options and privacy</a>
+</div>
+<p class="foot"><b>Unofficial fan tool, not affiliated with Marvel or Disney.</b> No network, nothing leaves your browser.</p>
+<script src="settings.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
