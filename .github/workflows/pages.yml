@@ -1,0 +1,69 @@
+name: pages
+
+# Builds the tester as a static site and publishes it with GitHub Pages, so the demo runs in the
+# browser at https://thisisisheanesu.github.io/doomsday-spoiler-shield/ with nothing to install.
+# Same build steps as the demo workflow: npm build, model files from models/, static site from
+# lists/compact/. Runs when the tester, lists or models change, and on demand.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/tester/**"
+      - "!tools/tester/demo/**"
+      - "lists/compact/**"
+      - "lists/addons/**"
+      - "models/**"
+      - ".github/workflows/pages.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: tools/tester/web/package-lock.json
+
+      - name: Build the web app
+        run: |
+          set -euo pipefail
+          (cd tools/tester/web && npm ci)
+          python tools/tester/clf_setup.py
+          (cd tools/tester/web && npm run build)
+
+      - name: Build the static site
+        run: python tools/tester/build_static.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: tools/tester/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -36,7 +36,7 @@ MAX_BYTES = 50 * 1000 * 1000
 # Everything the repository may contain. A path must match one of these globs.
 ALLOW = [
     "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md", ".gitignore", ".gitattributes",
-    ".github/workflows/demo.yml",
+    ".github/workflows/demo.yml", ".github/workflows/pages.yml",
     "docs/x_import_guide.md", "docs/x_surface_matrix.md",
     "scripts/check_release.py",
     "lists/**", "models/**",

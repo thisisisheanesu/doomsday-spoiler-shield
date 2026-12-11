@@ -6,6 +6,8 @@ filter words.
 
 Unofficial fan tool, not affiliated with Marvel or Disney.
 
+**Try it in your browser:** <https://thisisisheanesu.github.io/doomsday-spoiler-shield/>. Paste a post and see whether it would be hidden. It runs entirely on your device and the matched words stay masked.
+
 > **Spoiler warning.** The files under `lists/` are spoiler-bearing by design: they contain names
 > and terms connected with the film, ranked by how likely they are to appear in spoilers, and the
 > `official` lists also reflect what the official marketing showed. Do not open them if you are
