@@ -59,7 +59,7 @@ NEVER_PATHS = [
 ]
 NEVER_COMPONENTS = {
     "node_modules", ".venv", "venv", "__pycache__", ".pytest_cache", ".ruff_cache", ".mypy_cache",
-    ".ipynb_checkpoints", "dist-test", "private", "data", "official_plus_reported", "tmp-take",
+    ".ipynb_checkpoints", "dist-test", "private", "data", "official_plus_reported", "tmp-take", ".tmp-work",
 }
 NEVER_NAMES = [
     "dists.pkl", "*.pkl", "*.pickle", "*.data", "sym_shape_infer_temp.onnx", "*.pt", "*.bin",
@@ -69,10 +69,11 @@ NEVER_NAMES = [
     "*.jsonl", "local.yaml", "*official_plus_reported*",
 ]
 # Allowed exceptions to NEVER_NAMES (exact relative paths or globs).
-NEVER_EXCEPT = ["tools/tester/demo/demo.jsonl"]   # the kaviri demo script (invented posts)
+# the kaviri demo script (invented posts) and the full-quality cut of the demo the README links to
+NEVER_EXCEPT = ["tools/tester/demo/demo.jsonl", "tools/tester/demo/demo.mp4"]
 
 BINARY_EXT = {".onnx", ".glb", ".hdr", ".png", ".gif", ".jpg", ".jpeg", ".webp", ".woff", ".woff2",
-              ".wasm", ".parquet", ".ico"}
+              ".wasm", ".parquet", ".ico", ".mp4"}
 
 SECRET_PATTERNS = {
     "github token": r"\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{40,}\b",

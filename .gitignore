@@ -4,7 +4,8 @@ tools/tester/site/
 tools/tester/web/dist/
 tools/tester/web/public/clf/
 tools/tester/web/.tmp-work/
-tools/tester/demo/demo.mp4
+tools/tester/demo/take.mp4
+tools/tester/demo/.tmp-work/
 tools/tester/demo/tmp-take/
 tools/extension/dist/
 tools/extension/dist-test/

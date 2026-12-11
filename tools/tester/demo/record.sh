@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 # Re-film the tester demo on a laptop, the same way .github/workflows/demo.yml does in CI:
 # build the web app if needed, build the static site, serve it, film tools/tester/demo/demo.jsonl
-# with kaviri, then cut the README GIF and its poster frame and refresh the README's demo section.
+# with kaviri, then cut the README GIF, the full-quality MP4 and the poster frame and refresh the
+# README's demo section.
 #
 #   tools/tester/demo/record.sh            # REBUILD=1 forces a fresh web build
 #
 # Needs: kaviri (on PATH, or KAVIRI=/path/to/kaviri; https://kaviri.dev), node and npm, ffmpeg,
-# curl and python3 (standard library only). Extra recorder flags go in KAVIRI_ARGS.
+# curl and python3 (standard library only); gifsicle, when present, makes the GIF smaller. Extra
+# recorder flags go in KAVIRI_ARGS; SCALE and SLOWMO override the capture.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"
@@ -34,7 +36,7 @@ fi
 SERVER=$!
 # The frame spool goes to a visible folder on disk: snap Chromium cannot use a hidden one, and
 # /tmp is often a small tmpfs.
-TAKE_TMP="$ROOT/$DEMO/tmp-take"
+TAKE_TMP="${TAKE_TMP:-$ROOT/$DEMO/tmp-take}"
 mkdir -p "$TAKE_TMP"
 trap 'kill "$SERVER" 2>/dev/null || true; rm -rf "$TAKE_TMP"' EXIT
 for _ in $(seq 1 80); do curl -sf "http://127.0.0.1:$PORT/" >/dev/null && break; sleep 0.25; done
@@ -42,10 +44,14 @@ for _ in $(seq 1 80); do curl -sf "http://127.0.0.1:$PORT/" >/dev/null && break;
 # kaviri's browser runs without a GPU; this lets WebGL fall back to software so the 3D mask is
 # filmed (without it the page shows its static poster instead, which is also fine).
 export KAVIRI_CHROMIUM_ARGS="${KAVIRI_CHROMIUM_ARGS:-} --enable-unsafe-swiftshader"
+# Captured at 2x (the readme preset's own scale): the camera zooms in on the composer and the mask,
+# and a 1x capture goes soft as soon as it does. Software WebGL paints a 2x frame slowly, so the
+# page's clock runs SLOWMO times slower while filming, which gives the GIF real frames, not repeats.
+# The raw take is take.mp4 (not committed); cut.sh makes demo.gif, demo.mp4 and the poster from it.
 # shellcheck disable=SC2086
-TMPDIR="$TAKE_TMP" "$KAVIRI" record --script "$DEMO/demo.jsonl" --out "$DEMO/demo.mp4" \
-  --preset readme --background none --scale 1 --slowmo 2 ${KAVIRI_ARGS:-}
+TMPDIR="$TAKE_TMP" "$KAVIRI" record --script "$DEMO/demo.jsonl" --out "$DEMO/take.mp4" \
+  --preset readme --background none --scale "${SCALE:-2}" --slowmo "${SLOWMO:-4}" ${KAVIRI_ARGS:-}
 
-sh "$DEMO/cut.sh" "$DEMO/demo.mp4" "$DEMO"
+sh "$DEMO/cut.sh" "$DEMO/take.mp4" "$DEMO"
 "$PY" "$DEMO/readme_section.py"
-ls -lh "$DEMO/demo.gif" "$DEMO/demo-poster.png"
+ls -lh "$DEMO/demo.gif" "$DEMO/demo.mp4" "$DEMO/demo-poster.png"

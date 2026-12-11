@@ -5,7 +5,7 @@ name: demo
 # repository: the web app is built with npm, the smart model files come from models/ (or, if the
 # ONNX files are not committed, from the Hugging Face repositories named in models/models.json),
 # and the static site is written from the compact lists in lists/compact/ by a standard-library
-# Python script. On a push to main or a manual run the new GIF, poster and README section are
+# Python script. On a push to main or a manual run the new GIF, MP4, poster and README section are
 # committed; on a pull request kaviri comments with a preview instead.
 # tools/tester/demo/record.sh does the same on a laptop.
 
@@ -17,6 +17,7 @@ on:
       - "tools/tester/**"
       - "!tools/tester/demo/demo.gif"
       - "!tools/tester/demo/demo-poster.png"
+      - "!tools/tester/demo/demo.mp4"
       - ".github/workflows/demo.yml"
   pull_request:
     paths:
@@ -47,14 +48,19 @@ jobs:
           cache: npm
           cache-dependency-path: tools/tester/web/package-lock.json
 
-      - name: Install ffmpeg
+      - name: Install ffmpeg and gifsicle
         run: |
           set -euo pipefail
-          if ! command -v ffmpeg >/dev/null; then
+          need=""
+          command -v ffmpeg >/dev/null || need="$need ffmpeg"
+          # gifsicle --lossy takes a good share off the README GIF (cut.sh uses it when present)
+          command -v gifsicle >/dev/null || need="$need gifsicle"
+          if [ -n "$need" ]; then
             sudo apt-get update -qq
-            sudo apt-get install -y -qq ffmpeg
+            sudo apt-get install -y -qq $need
           fi
           ffmpeg -version | head -1
+          gifsicle --version | head -1
 
       - name: Build the web app
         run: |
@@ -74,23 +80,27 @@ jobs:
           echo "the static site did not come up"; exit 1
 
       - name: Film the demo
-        uses: kaviridev/kaviri@v1
+        # Pinned to a commit of kaviri's main branch: its v1 tag predates the slowmo and comment
+        # inputs (with v1 both were ignored with an "Unexpected input" warning).
+        uses: kaviridev/kaviri@e0814c0a08101d679ea0928b5d357f46d803e613
         with:
           script: tools/tester/demo/demo.jsonl
-          out: tools/tester/demo/demo.mp4
+          # the raw take; cut.sh makes demo.gif, demo.mp4 and the poster from it
+          out: tools/tester/demo/take.mp4
           preset: readme
           background: none
-          # one capture pixel per video pixel: the README GIF is 600 px wide, and software WebGL
-          # at 2x makes every frame of the 3D mask several times slower to paint
-          scale: "1"
-          slowmo: "2"
+          # 2x capture: the camera zooms in on the composer and the mask, and a 1x capture goes soft
+          # as soon as it does. Software WebGL paints a 2x frame of the 3D mask slowly, so the page's
+          # clock runs slowmo times slower while filming to give the GIF real frames.
+          scale: "2"
+          slowmo: "4"
           chromium-args: --enable-unsafe-swiftshader
           artifact-name: tester-demo
           comment: ${{ github.event_name == 'pull_request' }}
 
       - name: Check it is a real video that moves
         env:
-          OUT: tools/tester/demo/demo.mp4
+          OUT: tools/tester/demo/take.mp4
         run: |
           set -euo pipefail
           dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 -i "$OUT")
@@ -108,9 +118,9 @@ jobs:
       - name: Cut the GIF and poster
         run: |
           set -euo pipefail
-          sh tools/tester/demo/cut.sh tools/tester/demo/demo.mp4 tools/tester/demo
+          sh tools/tester/demo/cut.sh tools/tester/demo/take.mp4 tools/tester/demo
           python tools/tester/demo/readme_section.py
-          ls -lh tools/tester/demo/demo.gif tools/tester/demo/demo-poster.png
+          ls -lh tools/tester/demo/demo.gif tools/tester/demo/demo.mp4 tools/tester/demo/demo-poster.png
 
       - name: Safety check
         run: python scripts/check_release.py
@@ -120,7 +130,7 @@ jobs:
         if: github.event_name != 'pull_request'
         run: |
           set -euo pipefail
-          files="tools/tester/demo/demo.gif tools/tester/demo/demo-poster.png README.md"
+          files="tools/tester/demo/demo.gif tools/tester/demo/demo.mp4 tools/tester/demo/demo-poster.png README.md"
           if git diff --quiet -- $files && [ -z "$(git ls-files --others --exclude-standard -- $files)" ]; then
             echo "demo unchanged"; exit 0
           fi

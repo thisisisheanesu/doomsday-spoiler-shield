@@ -12,14 +12,17 @@ START, END = "<!-- tester-demo:start -->", "<!-- tester-demo:end -->"
 BLOCK = f"""{START}
 ## Demo
 
-[![The tester checking invented posts as they are typed in: everyday posts are shown, a made-up joke theory about the upcoming film is blacked out as Hidden, every click of Add post sends lightning across the mask, hovering a hidden row makes the mask go dark, and a peek reveals the post while the words that caused it stay hidden](tools/tester/demo/demo.gif)](tools/tester/demo/demo-poster.png)
+[![The tester checking invented posts as they are typed in: everyday posts are shown, a made-up joke theory about the upcoming film is blacked out as Hidden, every click of Add post sends lightning across the mask, hovering a hidden row makes the mask go dark, and a peek reveals the post while the words that caused it stay hidden](tools/tester/demo/demo.gif)](tools/tester/demo/demo.mp4)
 
-Filmed by a script with kaviri: kaviri.dev
+Filmed by a script with kaviri: [kaviri.dev](https://kaviri.dev)
+
+The GIF is re-filmed automatically by the [`demo` workflow](.github/workflows/demo.yml) whenever the
+tester changes, using the [kaviri GitHub action](https://github.com/kaviridev/kaviri). Click the GIF, or
+open [`demo.mp4`](tools/tester/demo/demo.mp4), for the full-quality video.
 
 Every post in the demo is invented (the film posts are obvious jokes and guesses, not leaks), and
-the words that caused a block stay hidden. The script is `tools/tester/demo/demo.jsonl`; the
-`demo` workflow (`.github/workflows/demo.yml`) films it again whenever the tester changes, and
-`tools/tester/demo/record.sh` does the same on a laptop.
+the words that caused a block stay hidden. The script is `tools/tester/demo/demo.jsonl`, and
+`tools/tester/demo/record.sh` films it on a laptop the same way the workflow does.
 {END}"""
 
 
